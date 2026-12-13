@@ -38,7 +38,7 @@ jobs:
           assert all(pinned.fullmatch(e["image"]) for e in entries), "unpinned image"
           print("images=" + json.dumps(entries, separators=(",", ":")))
           PYTHON
-      - uses: dtolnay/rust-toolchain@92e73e19cbfb3981e63ef478a16f95f415e634d3 # 1.99.0
+      - uses: dtolnay/rust-toolchain@c45f46d541e3dc26a86abfd256b18729ac90892f # 1.99.0
         with:
           targets: x86_64-unknown-linux-musl
       # Static, so it runs in every image below.

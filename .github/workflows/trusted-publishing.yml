@@ -47,7 +47,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@92e73e19cbfb3981e63ef478a16f95f415e634d3 # 1.99.0
+      - uses: dtolnay/rust-toolchain@c45f46d541e3dc26a86abfd256b18729ac90892f # 1.99.0
       - name: Decide whether this run may publish
         id: gate
         env:
@@ -79,7 +79,7 @@ jobs:
           python3 -B -m unittest discover -s scripts -p 'test_release_signing.py'
           python3 -B -m unittest discover -s scripts -p 'test_publish_release_assets.py'
       # The same toolchain publishes the crate; 0.1.2 was packaged with it.
-      - uses: dtolnay/rust-toolchain@92e73e19cbfb3981e63ef478a16f95f415e634d3 # 1.99.0
+      - uses: dtolnay/rust-toolchain@c45f46d541e3dc26a86abfd256b18729ac90892f # 1.99.0
       - name: Package release crates
         run: |
           set -euo pipefail
