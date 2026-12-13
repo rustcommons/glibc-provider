@@ -14,6 +14,7 @@ See the [versioned notes](https://github.com/rustcommons/glibc-provider/tree/mai
 
 ### Repository
 
+- Refresh the fuzz workspace lockfile (transitive cc, getrandom and r-efi updates). No product change.
 - Accept valid release signatures from a non-expiring subkey even when an old
   sibling subkey has expired; keep accepting pre-expiry signatures from the old
   subkey.
