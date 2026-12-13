@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@92e73e19cbfb3981e63ef478a16f95f415e634d3 # 1.99.0
+      - uses: dtolnay/rust-toolchain@c45f46d541e3dc26a86abfd256b18729ac90892f # 1.99.0
         with:
           components: rustfmt, clippy
       - run: cargo fmt --all -- --check
@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@547f64eaa184fd62768e02b77019e5408713ca53 # 1.90.0
+      - uses: dtolnay/rust-toolchain@532739a547c01aa70c7d8df1c06fd72b37f86102 # 1.90.0
       - run: cargo test --workspace --locked --offline
   data:
     if: github.event_name != 'pull_request' || github.event.pull_request.user.login != 'dependabot[bot]'
@@ -68,7 +68,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@92e73e19cbfb3981e63ef478a16f95f415e634d3 # 1.99.0
+      - uses: dtolnay/rust-toolchain@c45f46d541e3dc26a86abfd256b18729ac90892f # 1.99.0
       - run: cargo run --release --locked --offline -p glibc-provider-collector --bin glibc-provider-pack -- --check
       - name: Package and verify glibc-provider-sources
         run: |
