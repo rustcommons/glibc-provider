@@ -14,6 +14,9 @@ See the [versioned notes](https://github.com/rustcommons/glibc-provider/tree/mai
 
 ### Repository
 
+- Refresh seven Replay compiler image digests and requalify the rebuilt provider
+  objects on linux/amd64. Repository-only maintenance; no crate data change.
+
 - Re-pin `dtolnay/rust-toolchain` to the current heads of its per-version branches. The maintainer regenerated them, which left the old pins without branch history, and zizmor reported them as impostor commits. The installed toolchain versions are unchanged.
 - Refresh the fuzz workspace lockfile (transitive cc, getrandom and r-efi updates). No product change.
 - Accept valid release signatures from a non-expiring subkey even when an old
