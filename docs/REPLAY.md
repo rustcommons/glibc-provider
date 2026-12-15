@@ -174,6 +174,13 @@ succeeded at `7f3a5d6115f04ce80bfef2115fc42b9230202a0d` on 2026-10-31.
 This documentation audit did not rerun replay or extract new compiler counts.
 See the [trace index](REQUIREMENTS.md) for bounded evidence and gaps.
 
+## Image refresh results (2026-12-15)
+
+[The dated refresh record](REPLAY-2026-12-15.md) records the current registry
+indexes and linux/amd64 manifests, exact GCC/binutils versions and comparison
+with the December 14 baseline. All nine configurations passed with unchanged
+versions and byte-identical per-release reports; comparison rules are unchanged.
+
 ## Compiler images
 
 The Replay matrix lives in
