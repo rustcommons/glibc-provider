@@ -14,6 +14,9 @@ See the [versioned notes](https://github.com/rustcommons/glibc-provider/tree/mai
 
 ### Repository
 
+- Refresh the OSS-Fuzz Rust builder to its 2026-12-15 registry digest, retaining
+  nightly-2025-09-05. Repository-only fuzzing maintenance.
+
 - Refresh seven Replay compiler image digests and requalify the rebuilt provider
   objects on linux/amd64. Repository-only maintenance; no crate data change.
 
