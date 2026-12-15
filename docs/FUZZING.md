@@ -62,3 +62,12 @@ scanning (category `clusterfuzzlite`) when a crash is found; fork PRs get no
 upload permission. The ClusterFuzzLite actions are pinned by commit SHA; their own
 runner images are chosen upstream. No corpus storage repository is configured, so
 batch corpora live only as run artifacts; reviewed seeds live in Git.
+
+## Builder refresh (2026-12-15)
+
+The builder now pins the official `latest` manifest
+`sha256:556a4635245ff76819ef848bb2247bc8e79d4c0310bf78627f8fe4af6d39da37`.
+Its raw registry response SHA-256 matches the digest; its configuration remains
+linux/amd64 with `RUSTUP_TOOLCHAIN=nightly-2025-09-05`. The PR ClusterFuzzLite
+job must pass before merge. No targets, comparison rules or shipped crate inputs
+change. Digest refresh remains manual.
