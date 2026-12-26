@@ -179,3 +179,47 @@ also needs downstream application, exhaustive-link and Cargo integration
 qualification; passing object replay alone is insufficient. Publication and
 package/MSRV/license gates are in the [release plan](RELEASE-PLAN.md), and require
 separate authorization.
+
+## glibc security advisories
+
+The weekly/manual [advisory workflow](../.github/workflows/glibc-advisories.yml)
+reads only the official [Sourceware glibc repository](https://sourceware.org/git/?p=glibc.git),
+using the fixed HTTPS gitweb endpoint `https://sourceware.org/git/` with
+`p=glibc.git`. It resolves HEAD once, reads `advisories/GLIBC-SA-YYYY-NNNN`
+at that immutable commit, and resolves every listed fix (including backports)
+to its old/new changed paths. TLS verification stays enabled; no third-party
+feed or package is used.
+
+The comparison joins `objects.tsv`, `inputs.tsv` and `files.tsv` for **every
+release 2.17–2.44**. It matches exact `archive` input paths, including recorded
+compile headers, to `crt1.o`, `crti.o`, `crtn.o`, `libc_nonshared.a` and the
+pre-2.28 `libpthread_nonshared.a`. It does not treat an entire source directory
+or all installed headers as embedded inputs. Generated headers lack a recorded
+upstream template map, and compiler/kernel inputs are outside this comparison.
+A match is conservative file-level evidence requiring review, not proof of
+exploitability in every matching release. `runtime-only` means no overlap in
+these recorded inputs; it is not a general security clearance. cargo-libc uses
+dynamic glibc, so runtime `libc.so`/`ld.so` updates are the target distro's job.
+
+The reviewed [baseline](../qualification/glibc-advisories.json) records upstream
+blob identities, CVEs, vulnerable/fixed version labels, fix hashes/paths, matched
+objects/releases and check dates. Version labels are upstream commit annotations,
+not invented affected-version intervals: e.g. `2.44-102` means a branch fix **not
+in the 2.44 tarball**. Changed advisories or input tables trigger reassessment.
+A missing fix is unresolved and alerts for manual review; it never silently
+becomes runtime-only. The seed explicitly records the coordinator's runtime scope
+review for catopen (no upstream fix tags yet), and identifies upstream's rejected
+advisory separately. Manual reviews are bound to exact advisory blob identities.
+
+Run `python3 -I scripts/glibc_advisories.py check --report /tmp/advisories.md`.
+New or changed records open/update one bot-owned issue on weekly/manual runs;
+PR runs are read-only. An **EMBEDDED — ACTION REQUIRED** result calls for reviewing
+which versions are affected, rebuilding providers, release notes and a user
+advisory, with the owner's normal release authorization. Resolve **UNRESOLVED**
+items before accepting a baseline. Inspect fixes and matching inputs, then run
+`python3 -I scripts/glibc_advisories.py seed` and submit the resulting JSON in a
+reviewed PR. Close the tracking issue after recording the reviewed assessments.
+The workflow never commits a baseline, rebuilds or publishes anything. A failed
+fetch, malformed advisory or incomplete mapping is a failed check, not a clean
+result. Offline checks: `python3 -B -m unittest discover -s scripts -p
+'test_glibc_advisories.py'`.

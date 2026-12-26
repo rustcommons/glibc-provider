@@ -14,6 +14,12 @@ See the [versioned notes](https://github.com/rustcommons/glibc-provider/tree/mai
 
 ### Repository
 
+- Added a weekly check of official glibc advisories against the recorded startup
+  and nonshared object source/header inputs. New or changed advisories are
+  reported in one review issue; embedded-input matches require provider review,
+  while runtime-only fixes belong to the target distribution. The seeded
+  advisory baseline is reviewed through PRs; no crate or provider changes.
+
 - Refresh the OSS-Fuzz Rust builder to its 2026-12-15 registry digest, retaining
   nightly-2025-09-05. Repository-only fuzzing maintenance.
 

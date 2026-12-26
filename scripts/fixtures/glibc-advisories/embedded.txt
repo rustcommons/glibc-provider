@@ -1,0 +1,8 @@
+Embedded startup fixture
+
+Synthetic advisory for startup inputs.
+
+CVE-Id: CVE-2099-1001
+Public-Date: 2099-01-01
+Vulnerable-Commit: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (2.17)
+Fix-Commit: cccccccccccccccccccccccccccccccccccccccc (2.45)

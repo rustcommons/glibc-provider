@@ -1,0 +1,6685 @@
+{
+  "schema": 1,
+  "upstream": "https://sourceware.org/git/",
+  "upstream_commit": "0d6b48e799156de3c700aa651932cbd4ea4742a8",
+  "checked_on": "2026-12-26",
+  "releases": [
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "2.21",
+    "2.22",
+    "2.23",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.35",
+    "2.36",
+    "2.37",
+    "2.38",
+    "2.39",
+    "2.40",
+    "2.41",
+    "2.42",
+    "2.43",
+    "2.44"
+  ],
+  "inputs_sha256": "00b5ed2320150dc3de6d2b6bf5f74dd3bff1e428325c6b6fbe41a63269e094cb",
+  "manual_reviews": {
+    "GLIBC-SA-2026-0035": {
+      "advisory_blob": "1b992ee168478e71a4c0d24e633b5d123b35a1df",
+      "verdict": "runtime-only",
+      "reviewed_on": "2026-12-26",
+      "reason": "Coordinator scope review (2026-12-26): catopen (catgets/) is implemented in libc.so and is not among this repository's startup or nonshared inputs. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
+    }
+  },
+  "advisories": [
+    {
+      "id": "GLIBC-SA-2023-0001",
+      "cves": [
+        "CVE-2023-25139"
+      ],
+      "title": "printf: incorrect output for integers with thousands separator and width field",
+      "public_date": "2023-02-02",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "e88b9f0e5cc50cab57a299dc7efe1a4eb385161d",
+          "version": "2.37"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "c980549cc6a1c03c23cc2fe3e7b0fe626a0364b0",
+          "version": "2.38"
+        },
+        {
+          "commit": "07b9521fc6369d000216b96562ff7c0ed32a16c4",
+          "version": "2.37-4"
+        }
+      ],
+      "fixed_versions": [
+        "2.37-4",
+        "2.38"
+      ],
+      "advisory_blob": "3d19c91b6a676ffd35938e337de7babc24ebc297",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2023-0002",
+      "cves": [
+        "CVE-2023-4527"
+      ],
+      "title": "getaddrinfo: Stack read overflow in no-aaaa mode",
+      "public_date": "2023-09-12",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "f282cdbe7f436c75864e5640a409a10485e9abb2",
+          "version": "2.36"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "bd77dd7e73e3530203be1c52c8a29d08270cb25d",
+          "version": "2.39"
+        },
+        {
+          "commit": "4ea972b7edd7e36610e8cde18bf7a8149d7bac4f",
+          "version": "2.36-113"
+        },
+        {
+          "commit": "b7529346025a130fee483d42178b5c118da971bb",
+          "version": "2.37-38"
+        },
+        {
+          "commit": "b25508dd774b617f99419bdc3cf2ace4560cd2d6",
+          "version": "2.38-19"
+        }
+      ],
+      "fixed_versions": [
+        "2.36-113",
+        "2.37-38",
+        "2.38-19",
+        "2.39"
+      ],
+      "advisory_blob": "5122669a6451f8030f222a6cbd6d87469414771f",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2023-0003",
+      "cves": [
+        "CVE-2023-4806"
+      ],
+      "title": "getaddrinfo: Potential use-after-free",
+      "public_date": "2023-09-12",
+      "rejected_date": null,
+      "affected_versions": [],
+      "fix_commits": [
+        {
+          "commit": "973fe93a5675c42798b2161c6f29c01b0e243994",
+          "version": "2.39"
+        },
+        {
+          "commit": "e09ee267c03e3150c2c9ba28625ab130705a485e",
+          "version": "2.34-420"
+        },
+        {
+          "commit": "e3ccb230a961b4797510e6a1f5f21fd9021853e7",
+          "version": "2.35-270"
+        },
+        {
+          "commit": "a9728f798ec7f05454c95637ee6581afaa9b487d",
+          "version": "2.36-115"
+        },
+        {
+          "commit": "6529a7466c935f36e9006b854d6f4e1d4876f942",
+          "version": "2.37-39"
+        },
+        {
+          "commit": "00ae4f10b504bc4564e9f22f00907093f1ab9338",
+          "version": "2.38-20"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-420",
+        "2.35-270",
+        "2.36-115",
+        "2.37-39",
+        "2.38-20",
+        "2.39"
+      ],
+      "advisory_blob": "d3aef803480bc2987e71cd0bbd37f6f57b77ff0d",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2023-0004",
+      "cves": [
+        "CVE-2023-4911"
+      ],
+      "title": "tunables: local privilege escalation through buffer overflow",
+      "public_date": "2023-10-03",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "2ed18c5b534d9e92fc006202a5af0df6b72e7aca",
+          "version": "2.34"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "1056e5b4c3f2d90ed2b4a55f96add28da2f4c8fa",
+          "version": "2.39"
+        },
+        {
+          "commit": "dcc367f148bc92e7f3778a125f7a416b093964d9",
+          "version": "2.34-423"
+        },
+        {
+          "commit": "c84018a05aec80f5ee6f682db0da1130b0196aef",
+          "version": "2.35-274"
+        },
+        {
+          "commit": "22955ad85186ee05834e47e665056148ca07699c",
+          "version": "2.36-118"
+        },
+        {
+          "commit": "b4e23c75aea756b4bddc4abcf27a1c6dca8b6bd3",
+          "version": "2.37-45"
+        },
+        {
+          "commit": "750a45a783906a19591fb8ff6b7841470f1f5701",
+          "version": "2.38-27"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-423",
+        "2.35-274",
+        "2.36-118",
+        "2.37-45",
+        "2.38-27",
+        "2.39"
+      ],
+      "advisory_blob": "5286a7aa545cd942b9fa7e2899593da2f0ae278b",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2023-0005",
+      "cves": [
+        "CVE-2023-5156"
+      ],
+      "title": "getaddrinfo: DoS due to memory leak",
+      "public_date": "2023-09-25",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "e09ee267c03e3150c2c9ba28625ab130705a485e",
+          "version": "2.34-420"
+        },
+        {
+          "commit": "e3ccb230a961b4797510e6a1f5f21fd9021853e7",
+          "version": "2.35-270"
+        },
+        {
+          "commit": "a9728f798ec7f05454c95637ee6581afaa9b487d",
+          "version": "2.36-115"
+        },
+        {
+          "commit": "6529a7466c935f36e9006b854d6f4e1d4876f942",
+          "version": "2.37-39"
+        },
+        {
+          "commit": "00ae4f10b504bc4564e9f22f00907093f1ab9338",
+          "version": "2.38-20"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "8006457ab7e1cd556b919f477348a96fe88f2e49",
+          "version": "2.34-421"
+        },
+        {
+          "commit": "17092c0311f954e6f3c010f73ce3a78c24ac279a",
+          "version": "2.35-272"
+        },
+        {
+          "commit": "856bac55f98dc840e7c27cfa82262b933385de90",
+          "version": "2.36-116"
+        },
+        {
+          "commit": "4473d1b87d04b25cdd0e0354814eeaa421328268",
+          "version": "2.37-42"
+        },
+        {
+          "commit": "5ee59ca371b99984232d7584fe2b1a758b4421d3",
+          "version": "2.38-24"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-421",
+        "2.35-272",
+        "2.36-116",
+        "2.37-42",
+        "2.38-24"
+      ],
+      "advisory_blob": "cc4eb90b8283dc143eac33827ec4eda1247fb288",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0001",
+      "cves": [
+        "CVE-2023-6246"
+      ],
+      "title": "syslog: Heap buffer overflow in __vsyslog_internal",
+      "public_date": "2024-01-30",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "52a5be0df411ef3ff45c10c7c308cb92993d15b1",
+          "version": "2.37"
+        },
+        {
+          "commit": "b0e7888d1fa2dbd2d9e1645ec8c796abf78880b9",
+          "version": "2.36-16"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "6bd0e4efcc78f3c0115e5ea9739a1642807450da",
+          "version": "2.39"
+        },
+        {
+          "commit": "23514c72b780f3da097ecf33a793b7ba9c2070d2",
+          "version": "2.38-42"
+        },
+        {
+          "commit": "97a4292aa4a2642e251472b878d0ec4c46a0e59a",
+          "version": "2.37-57"
+        },
+        {
+          "commit": "d1a83b6767f68b3cb5b4b4ea2617254acd040c82",
+          "version": "2.36-126"
+        }
+      ],
+      "fixed_versions": [
+        "2.36-126",
+        "2.37-57",
+        "2.38-42",
+        "2.39"
+      ],
+      "advisory_blob": "28931c75ae018cc398344af80e6be6ab6e1874b7",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0002",
+      "cves": [
+        "CVE-2023-6779"
+      ],
+      "title": "syslog: Heap buffer overflow in __vsyslog_internal",
+      "public_date": "2024-01-30",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "52a5be0df411ef3ff45c10c7c308cb92993d15b1",
+          "version": "2.37"
+        },
+        {
+          "commit": "b0e7888d1fa2dbd2d9e1645ec8c796abf78880b9",
+          "version": "2.36-16"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "7e5a0c286da33159d47d0122007aac016f3e02cd",
+          "version": "2.39"
+        },
+        {
+          "commit": "d0338312aace5bbfef85e03055e1212dd0e49578",
+          "version": "2.38-43"
+        },
+        {
+          "commit": "67062eccd9a65d7fda9976a56aeaaf6c25a80214",
+          "version": "2.37-58"
+        },
+        {
+          "commit": "2bc9d7c002bdac38b5c2a3f11b78e309d7765b83",
+          "version": "2.36-127"
+        }
+      ],
+      "fixed_versions": [
+        "2.36-127",
+        "2.37-58",
+        "2.38-43",
+        "2.39"
+      ],
+      "advisory_blob": "940bfcf2fcb760505ec59d84b94250aaf49c3be9",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0003",
+      "cves": [
+        "CVE-2023-6780"
+      ],
+      "title": "syslog: Integer overflow in __vsyslog_internal",
+      "public_date": "2024-01-30",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "52a5be0df411ef3ff45c10c7c308cb92993d15b1",
+          "version": "2.37"
+        },
+        {
+          "commit": "b0e7888d1fa2dbd2d9e1645ec8c796abf78880b9",
+          "version": "2.36-16"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ddf542da94caf97ff43cc2875c88749880b7259b",
+          "version": "2.39"
+        },
+        {
+          "commit": "d37c2b20a4787463d192b32041c3406c2bd91de0",
+          "version": "2.38-44"
+        },
+        {
+          "commit": "2b58cba076e912961ceaa5fa58588e4b10f791c0",
+          "version": "2.37-59"
+        },
+        {
+          "commit": "b9b7d6a27aa0632f334352fa400771115b3c69b7",
+          "version": "2.36-128"
+        }
+      ],
+      "fixed_versions": [
+        "2.36-128",
+        "2.37-59",
+        "2.38-44",
+        "2.39"
+      ],
+      "advisory_blob": "b43a5150ab1b0cc4ef2cabf5bf792428389f5e37",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0004",
+      "cves": [
+        "CVE-2024-2961"
+      ],
+      "title": "ISO-2022-CN-EXT: fix out-of-bound writes when writing escape sequence",
+      "public_date": "2024-04-17",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "755104edc75c53f4a0e7440334e944ad3c6b32fc",
+          "version": "2.1.93-169"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "f9dc609e06b1136bb0408be9605ce7973a767ada",
+          "version": "2.40"
+        },
+        {
+          "commit": "31da30f23cddd36db29d5b6a1c7619361b271fb4",
+          "version": "2.39-31"
+        },
+        {
+          "commit": "e1135387deded5d73924f6ca20c72a35dc8e1bda",
+          "version": "2.38-66"
+        },
+        {
+          "commit": "89ce64b269a897a7780e4c73a7412016381c6ecf",
+          "version": "2.37-89"
+        },
+        {
+          "commit": "4ed98540a7fd19f458287e783ae59c41e64df7b5",
+          "version": "2.36-164"
+        },
+        {
+          "commit": "36280d1ce5e245aabefb877fe4d3c6cff95dabfa",
+          "version": "2.35-315"
+        },
+        {
+          "commit": "a8b0561db4b9847ebfbfec20075697d5492a363c",
+          "version": "2.34-459"
+        },
+        {
+          "commit": "ed4f16ff6bed3037266f1fa682ebd32a18fce29c",
+          "version": "2.33-263"
+        },
+        {
+          "commit": "682ad4c8623e611a971839990ceef00346289cc9",
+          "version": "2.32-140"
+        },
+        {
+          "commit": "3703c32a8d304c1ee12126134ce69be965f38000",
+          "version": "2.31-154"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-154",
+        "2.32-140",
+        "2.33-263",
+        "2.34-459",
+        "2.35-315",
+        "2.36-164",
+        "2.37-89",
+        "2.38-66",
+        "2.39-31",
+        "2.40"
+      ],
+      "advisory_blob": "9b33a8b15811c26e88b025ba3b9ba7e164f22866",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0005",
+      "cves": [
+        "CVE-2024-33599"
+      ],
+      "title": "nscd: Stack-based buffer overflow in netgroup cache",
+      "public_date": "2024-04-23",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "684ae515993269277448150a1ca70db3b94aa5bd",
+          "version": "2.15"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "69c58d5ef9f584ea198bd00f7964d364d0e6b921",
+          "version": "2.31-155"
+        },
+        {
+          "commit": "a77064893bfe8a701770e2f53a4d33805bc47a5a",
+          "version": "2.32-141"
+        },
+        {
+          "commit": "5c75001a96abcd50cbdb74df24c3f013188d076e",
+          "version": "2.33-264"
+        },
+        {
+          "commit": "52f73e5c4e29b14e79167272297977f360ae1e97",
+          "version": "2.34-460"
+        },
+        {
+          "commit": "7a95873543ce225376faf13bb71c43dea6d24f86",
+          "version": "2.35-316"
+        },
+        {
+          "commit": "caa3151ca460bdd9330adeedd68c3112d97bffe4",
+          "version": "2.36-165"
+        },
+        {
+          "commit": "f75c298e747b2b8b41b1c2f551c011a52c41bfd1",
+          "version": "2.37-91"
+        },
+        {
+          "commit": "5968aebb86164034b8f8421b4abab2f837a5bdaf",
+          "version": "2.38-72"
+        },
+        {
+          "commit": "1263d583d2e28afb8be53f8d6922f0842036f35d",
+          "version": "2.39-35"
+        },
+        {
+          "commit": "87801a8fd06db1d654eea3e4f7626ff476a9bdaa",
+          "version": "2.40"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-155",
+        "2.32-141",
+        "2.33-264",
+        "2.34-460",
+        "2.35-316",
+        "2.36-165",
+        "2.37-91",
+        "2.38-72",
+        "2.39-35",
+        "2.40"
+      ],
+      "advisory_blob": "a59596610a0ea74d905a2452fc50283dad58e115",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0006",
+      "cves": [
+        "CVE-2024-33600"
+      ],
+      "title": "nscd: Null pointer crash after notfound response",
+      "public_date": "2024-04-24",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "684ae515993269277448150a1ca70db3b94aa5bd",
+          "version": "2.15"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "b048a482f088e53144d26a61c390bed0210f49f2",
+          "version": "2.40"
+        },
+        {
+          "commit": "7835b00dbce53c3c87bbbb1754a95fb5e58187aa",
+          "version": "2.40"
+        },
+        {
+          "commit": "c99f886de54446cd4447db6b44be93dabbdc2f8b",
+          "version": "2.39-37"
+        },
+        {
+          "commit": "5a508e0b508c8ad53bd0d2fb48fd71b242626341",
+          "version": "2.39-36"
+        },
+        {
+          "commit": "2ae9446c1b7a3064743b4a51c0bbae668ee43e4c",
+          "version": "2.38-74"
+        },
+        {
+          "commit": "541ea5172aa658c4bd5c6c6d6fd13903c3d5bb0a",
+          "version": "2.38-73"
+        },
+        {
+          "commit": "a8070b31043c7585c36ba68a74298c4f7af075c3",
+          "version": "2.37-93"
+        },
+        {
+          "commit": "5eea50c4402e39588de98aa1d4469a79774703d4",
+          "version": "2.37-92"
+        },
+        {
+          "commit": "f205b3af56740e3b014915b1bd3b162afe3407ef",
+          "version": "2.36-167"
+        },
+        {
+          "commit": "c34f470a615b136170abd16142da5dd0c024f7d1",
+          "version": "2.36-166"
+        },
+        {
+          "commit": "bafadc589fbe21ae330e8c2af74db9da44a17660",
+          "version": "2.35-318"
+        },
+        {
+          "commit": "4370bef52b0f3f3652c6aa13d7a9bb3ac079746d",
+          "version": "2.35-317"
+        },
+        {
+          "commit": "1f94122289a9bf7dba573f5d60327aaa2b85cf2e",
+          "version": "2.34-462"
+        },
+        {
+          "commit": "966d6ac9e40222b84bb21674cc4f83c8d72a5a26",
+          "version": "2.34-461"
+        },
+        {
+          "commit": "e3eef1b8fbdd3a7917af466ca9c4b7477251ca79",
+          "version": "2.33-266"
+        },
+        {
+          "commit": "f20a8d696b13c6261b52a6434899121f8b19d5a7",
+          "version": "2.33-265"
+        },
+        {
+          "commit": "be602180146de37582a3da3a0caa4b719645de9c",
+          "version": "2.32-143"
+        },
+        {
+          "commit": "394eae338199078b7961b051c191539870742d7b",
+          "version": "2.32-142"
+        },
+        {
+          "commit": "8d7949183760170c61e55def723c1d8050187874",
+          "version": "2.31-157"
+        },
+        {
+          "commit": "304ce5fe466c4762b21b36c26926a4657b59b53e",
+          "version": "2.31-156"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-156",
+        "2.31-157",
+        "2.32-142",
+        "2.32-143",
+        "2.33-265",
+        "2.33-266",
+        "2.34-461",
+        "2.34-462",
+        "2.35-317",
+        "2.35-318",
+        "2.36-166",
+        "2.36-167",
+        "2.37-92",
+        "2.37-93",
+        "2.38-73",
+        "2.38-74",
+        "2.39-36",
+        "2.39-37",
+        "2.40"
+      ],
+      "advisory_blob": "d44148d3d97bddac42450649032ebbd96b59062e",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0007",
+      "cves": [
+        "CVE-2024-33601"
+      ],
+      "title": "nscd: netgroup cache may terminate daemon on memory allocation failure",
+      "public_date": "2024-04-24",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "684ae515993269277448150a1ca70db3b94aa5bd",
+          "version": "2.15"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "c04a21e050d64a1193a6daab872bca2528bda44b",
+          "version": "2.40"
+        },
+        {
+          "commit": "a9a8d3eebb145779a18d90e3966009a1daa63cd8",
+          "version": "2.39-38"
+        },
+        {
+          "commit": "71af8ca864345d39b746d5cee84b94b430fad5db",
+          "version": "2.38-75"
+        },
+        {
+          "commit": "6e106dc214d6a033a4e945d1c6cf58061f1c5f1f",
+          "version": "2.37-94"
+        },
+        {
+          "commit": "b6742463694b1dfdd5120b91ee21cf05d15ec2e2",
+          "version": "2.36-168"
+        },
+        {
+          "commit": "7a5864cac60e06000394128a5a2817b03542f5a3",
+          "version": "2.35-319"
+        },
+        {
+          "commit": "86f1d5f4129c373ac6fb6df5bcf38273838843cb",
+          "version": "2.34-463"
+        },
+        {
+          "commit": "4d27d4b9a188786fc6a56745506cec2acfc51f83",
+          "version": "2.33-267"
+        },
+        {
+          "commit": "3ed195a8ec89da281e3c4bf887a13d281b72d8f4",
+          "version": "2.32-144"
+        },
+        {
+          "commit": "bbf5a58ccb55679217f94de706164d15372fbbc0",
+          "version": "2.31-158"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-158",
+        "2.32-144",
+        "2.33-267",
+        "2.34-463",
+        "2.35-319",
+        "2.36-168",
+        "2.37-94",
+        "2.38-75",
+        "2.39-38",
+        "2.40"
+      ],
+      "advisory_blob": "b6928fa27a69e325624b1a395ecb1bbba537ad80",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2024-0008",
+      "cves": [
+        "CVE-2024-33602"
+      ],
+      "title": "nscd: netgroup cache assumes NSS callback uses in-buffer strings",
+      "public_date": "2024-04-24",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "684ae515993269277448150a1ca70db3b94aa5bd",
+          "version": "2.15"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "c04a21e050d64a1193a6daab872bca2528bda44b",
+          "version": "2.40"
+        },
+        {
+          "commit": "a9a8d3eebb145779a18d90e3966009a1daa63cd8",
+          "version": "2.39-38"
+        },
+        {
+          "commit": "71af8ca864345d39b746d5cee84b94b430fad5db",
+          "version": "2.38-75"
+        },
+        {
+          "commit": "6e106dc214d6a033a4e945d1c6cf58061f1c5f1f",
+          "version": "2.37-94"
+        },
+        {
+          "commit": "b6742463694b1dfdd5120b91ee21cf05d15ec2e2",
+          "version": "2.36-168"
+        },
+        {
+          "commit": "7a5864cac60e06000394128a5a2817b03542f5a3",
+          "version": "2.35-319"
+        },
+        {
+          "commit": "86f1d5f4129c373ac6fb6df5bcf38273838843cb",
+          "version": "2.34-463"
+        },
+        {
+          "commit": "4d27d4b9a188786fc6a56745506cec2acfc51f83",
+          "version": "2.33-267"
+        },
+        {
+          "commit": "3ed195a8ec89da281e3c4bf887a13d281b72d8f4",
+          "version": "2.32-144"
+        },
+        {
+          "commit": "bbf5a58ccb55679217f94de706164d15372fbbc0",
+          "version": "2.31-158"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-158",
+        "2.32-144",
+        "2.33-267",
+        "2.34-463",
+        "2.35-319",
+        "2.36-168",
+        "2.37-94",
+        "2.38-75",
+        "2.39-38",
+        "2.40"
+      ],
+      "advisory_blob": "d93e2a6f0bf084df419efadee2d1a48c4f9003d7",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2025-0001",
+      "cves": [
+        "CVE-2025-0395"
+      ],
+      "title": "assert: Buffer overflow when printing assertion failure message",
+      "public_date": "2025-01-22",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "f8a3b5bf8fa1d0c43d2458e03cc109a04fdef194",
+          "version": "2.13-175"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "68ee0f704cb81e9ad0a78c644a83e1e9cd2ee578",
+          "version": "2.41"
+        },
+        {
+          "commit": "cdb9ba84191ce72e86346fb8b1d906e7cd930ea2",
+          "version": "2.42"
+        },
+        {
+          "commit": "69fda28279b497bd405fdd442a6d8e4d3d5f681b",
+          "version": "2.41-7"
+        },
+        {
+          "commit": "7d4b6bcae91f29d7b4daf15bab06b66cf1d2217c",
+          "version": "2.40-66"
+        },
+        {
+          "commit": "d6c156c326999f144cb5b73d29982108d549ad8a",
+          "version": "2.40-71"
+        },
+        {
+          "commit": "808a84a8b81468b517a4d721fdc62069cb8c211f",
+          "version": "2.39-146"
+        },
+        {
+          "commit": "f6d48470aef9264d2d56f4c4533eb76db7f9c2e4",
+          "version": "2.39-150"
+        },
+        {
+          "commit": "c32fd59314c343db88c3ea4a203870481d33c3d2",
+          "version": "2.38-122"
+        },
+        {
+          "commit": "f984e2d7e8299726891a1a497a3c36cd5542a0bf",
+          "version": "2.38-124"
+        },
+        {
+          "commit": "a3d7865b098a3a67c44f7812208d9ce4718873ba",
+          "version": "2.37-143"
+        },
+        {
+          "commit": "b989519fe1683c204ac24ec92830e3fe3bfaccad",
+          "version": "2.37-146"
+        },
+        {
+          "commit": "7971add7ee4171fdd8dfd17e7c04c4ed77a18845",
+          "version": "2.36-216"
+        },
+        {
+          "commit": "0487893d5c5bc6710d83d7c3152d888a0339559e",
+          "version": "2.36-219"
+        },
+        {
+          "commit": "8b5d4be762419c4f6176261c6fea40ac559b88dc",
+          "version": "2.35-370"
+        },
+        {
+          "commit": "8b3d09dc0d350191985f9d291cc30ce96f034b49",
+          "version": "2.35-373"
+        },
+        {
+          "commit": "df4e1f4a5096b385c9bcc94424cf2eaa227b3761",
+          "version": "2.34-500"
+        },
+        {
+          "commit": "31eb872cb21449832ab47ad5db83281d240e1d03",
+          "version": "2.34-503"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-500",
+        "2.34-503",
+        "2.35-370",
+        "2.35-373",
+        "2.36-216",
+        "2.36-219",
+        "2.37-143",
+        "2.37-146",
+        "2.38-122",
+        "2.38-124",
+        "2.39-146",
+        "2.39-150",
+        "2.40-66",
+        "2.40-71",
+        "2.41",
+        "2.41-7",
+        "2.42"
+      ],
+      "advisory_blob": "b053d32e91b16a8c7f169efd3ef2a13789a29c01",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2025-0002",
+      "cves": [
+        "CVE-2025-4802"
+      ],
+      "title": "elf: static setuid binary dlopen may incorrectly search LD_LIBRARY_PATH",
+      "public_date": "2025-05-16",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "10e93d968716ab82931d593bada121c17c0a4b93",
+          "version": "2.27"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "5451fa962cd0a90a0e2ec1d8910a559ace02bba0",
+          "version": "2.39"
+        },
+        {
+          "commit": "3be3728df2f1912c80abd3288bc6e3a25ad679e4",
+          "version": "2.38-132"
+        },
+        {
+          "commit": "7403ede2d7752e59e0c47d5d33d73c2bf850e7be",
+          "version": "2.37-154"
+        },
+        {
+          "commit": "2ef7850279b2931caf6d6d6743ebaa91839e1cf7",
+          "version": "2.36-227"
+        },
+        {
+          "commit": "621c65ccf12ddd415ceeb2234423bd1acd0fabb3",
+          "version": "2.35-387"
+        },
+        {
+          "commit": "35018c0fd20eac9ceaf60060fed2745b3177359d",
+          "version": "2.34-517"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-517",
+        "2.35-387",
+        "2.36-227",
+        "2.37-154",
+        "2.38-132",
+        "2.39"
+      ],
+      "advisory_blob": "161da13dd463fb4413fa4b5356cf639e8fcdbd6a",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2025-0003",
+      "cves": [
+        "CVE-2025-5702"
+      ],
+      "title": "power10: strcmp fails to save and restore nonvolatile vector registers",
+      "public_date": "2025-06-04",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "3367d8e180848030d1646f088759f02b8dfe0d6f",
+          "version": "2.39"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "15808c77b35319e67ee0dc8f984a9a1a434701bc",
+          "version": "2.42"
+        },
+        {
+          "commit": "0c76c951620f9e12df2a89b2c684878b55bb6795",
+          "version": "2.41-60"
+        },
+        {
+          "commit": "7e12550b8e3a11764a4a9090ce6bd3fc23fc8a8e",
+          "version": "2.40-139"
+        },
+        {
+          "commit": "06a70769fd0b2e1f2a3085ad50ab620282bd77b3",
+          "version": "2.39-209"
+        }
+      ],
+      "fixed_versions": [
+        "2.39-209",
+        "2.40-139",
+        "2.41-60",
+        "2.42"
+      ],
+      "advisory_blob": "2adeb3ce0062bcec6f23afdbe617e3501e9a74a2",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2025-0004",
+      "cves": [
+        "CVE-2025-5745"
+      ],
+      "title": "power10: strncmp fails to save and restore nonvolatile vector registers",
+      "public_date": "2025-06-05",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "23f0d81608d0ca6379894ef81670cf30af7fd081",
+          "version": "2.40"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "63c60101ce7c5eac42be90f698ba02099b41b965",
+          "version": "2.42"
+        },
+        {
+          "commit": "84bdbf8a6f2fdafd3661489dbb7f79835a52da82",
+          "version": "2.41-57"
+        },
+        {
+          "commit": "42a5a940c974d02540c8da26d6374c744d148cb9",
+          "version": "2.40-136"
+        }
+      ],
+      "fixed_versions": [
+        "2.40-136",
+        "2.41-57",
+        "2.42"
+      ],
+      "advisory_blob": "9409ca27c40d420db7d010cf17ab1b74dd294121",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2025-0005",
+      "cves": [
+        "CVE-2025-8058"
+      ],
+      "title": "posix: Fix double-free after allocation failure in regcomp",
+      "public_date": "2025-07-22",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "963d8d782fc98fb6dc3a66f0068795f9920c269d",
+          "version": "2.3.3-1596"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "7ea06e994093fa0bcca0d0ee2c1db271d8d7885d",
+          "version": "2.42"
+        },
+        {
+          "commit": "6fa61e5997cca8c92e7ea9816341ecb63f8623e3",
+          "version": "2.32-149"
+        },
+        {
+          "commit": "1ec499b16573ed84223c5ec93964734b8c078555",
+          "version": "2.33-272"
+        },
+        {
+          "commit": "90db02ef73907d830b1d8d86d554ba35626b006f",
+          "version": "2.34-521"
+        },
+        {
+          "commit": "a66bc3941ff298e474d5f02d0c3303401951141f",
+          "version": "2.35-391"
+        },
+        {
+          "commit": "80716187252ab0cf8139d24075e5e02303ae8298",
+          "version": "2.36-235"
+        },
+        {
+          "commit": "58b768addbc7a1696741157b34dd9580688c354e",
+          "version": "2.37-163"
+        },
+        {
+          "commit": "6a52d5cab01ee8d3303f7c0939d6b2618c8a9606",
+          "version": "2.38-153"
+        },
+        {
+          "commit": "b027d5b145f1b2908f370bdb96dfe40180d0fcb6",
+          "version": "2.39-212"
+        },
+        {
+          "commit": "2eb180377b96771b8368b0915669c8c7b267e739",
+          "version": "2.40-142"
+        },
+        {
+          "commit": "1e16d0096d80a6e12d5bfa8e0aafdd13c47efd65",
+          "version": "2.41-64"
+        }
+      ],
+      "fixed_versions": [
+        "2.32-149",
+        "2.33-272",
+        "2.34-521",
+        "2.35-391",
+        "2.36-235",
+        "2.37-163",
+        "2.38-153",
+        "2.39-212",
+        "2.40-142",
+        "2.41-64",
+        "2.42"
+      ],
+      "advisory_blob": "8cb4f597a5972abf20ca4686718fa5977d9a9ceb",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0001",
+      "cves": [
+        "CVE-2026-0861"
+      ],
+      "title": "Integer overflow in memalign leads to heap corruption",
+      "public_date": "2026-01-14",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "9bf8e29ca136094f73f69f725f15c51facc97206",
+          "version": "2.30"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "c9188d333717d3ceb7e3020011651f424f749f93",
+          "version": "2.43"
+        },
+        {
+          "commit": "7f19ef14fbce095d4c77395e258320cad2ea2b28",
+          "version": "2.30-153"
+        },
+        {
+          "commit": "f18446d7b4a423090ee5e328c36b3c2a0f26041c",
+          "version": "2.31-166"
+        },
+        {
+          "commit": "8aef9e7a7af9565c0324b4ecb38b30dfa3782fd8",
+          "version": "2.32-151"
+        },
+        {
+          "commit": "011293b4fd748cdd6f95874ba2b6aba9a3df8bff",
+          "version": "2.33-275"
+        },
+        {
+          "commit": "2c77e52108a58956c9f674b36e1f59a4e3fdcf4d",
+          "version": "2.34-525"
+        },
+        {
+          "commit": "499d1ccafccfe64df1b88deea2fa84d8180e8e8f",
+          "version": "2.35-399"
+        },
+        {
+          "commit": "fb6b8822175769b5794fb6ea04f2895483a29b61",
+          "version": "2.36-244"
+        },
+        {
+          "commit": "7b913d41a07836def826f2164c52541a9835f324",
+          "version": "2.37-172"
+        },
+        {
+          "commit": "744b63026a29f7eedbbc8e3a01a7f48a6eb0a085",
+          "version": "2.38-212"
+        },
+        {
+          "commit": "fb22fd3f5b415dd4cd6f7b5741c2f0412374e242",
+          "version": "2.39-286"
+        },
+        {
+          "commit": "bfc4dd9e526eacf3017dd8864ba0848e9d045dd4",
+          "version": "2.40-216"
+        },
+        {
+          "commit": "1e2c1ea4307197ccece0cda574bcfebf9080894c",
+          "version": "2.41-121"
+        },
+        {
+          "commit": "b0ec8fb689df862171f0f78994a3bdeb51313545",
+          "version": "2.42-49"
+        }
+      ],
+      "fixed_versions": [
+        "2.30-153",
+        "2.31-166",
+        "2.32-151",
+        "2.33-275",
+        "2.34-525",
+        "2.35-399",
+        "2.36-244",
+        "2.37-172",
+        "2.38-212",
+        "2.39-286",
+        "2.40-216",
+        "2.41-121",
+        "2.42-49",
+        "2.43"
+      ],
+      "advisory_blob": "51a728a700e11aad953e670a716b781cd591cc0d",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0002",
+      "cves": [
+        "CVE-2026-0915"
+      ],
+      "title": "getnetbyaddr and getnetbyaddr_r leak stack contents to DNS resovler",
+      "public_date": "2026-01-15",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "5f0e6fc702296840d2daa39f83f6cb1e40073d58",
+          "version": "1.92-1"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "e56ff82d5034ec66c6a78f517af6faa427f65b0b",
+          "version": "2.43"
+        },
+        {
+          "commit": "453e6b8dbab935257eb0802b0c97bca6b67ba30e",
+          "version": "2.42-50"
+        },
+        {
+          "commit": "15c9839a0b853f552b4ed9047841b6223f3c104d",
+          "version": "2.41-122"
+        },
+        {
+          "commit": "329c775788b2c9ff3da774ccf59fba7b6b8ff08e",
+          "version": "2.40-217"
+        },
+        {
+          "commit": "831f63b94ceb92fb14c0d1a7ddad35a0d1404c71",
+          "version": "2.39-287"
+        },
+        {
+          "commit": "49125ffc8e1674dc2a100dfdc5b78796f22e16f2",
+          "version": "2.38-213"
+        },
+        {
+          "commit": "ddcaed5dfb05b2c1a6ea842fd6b643501365450a",
+          "version": "2.37-173"
+        },
+        {
+          "commit": "a6bf47887f24b2b394acb301a3189fda04bd4d4d",
+          "version": "2.36-245"
+        },
+        {
+          "commit": "66f0cb057c9b4fb1249a5fec6ef4a63511a37899",
+          "version": "2.35-400"
+        },
+        {
+          "commit": "96863dee262225cfb79f9fe45e06fd188319c7b8",
+          "version": "2.34-526"
+        },
+        {
+          "commit": "d210011f1536c8322157cbb4fe4229b35c834c08",
+          "version": "2.33-276"
+        },
+        {
+          "commit": "1bc1832cfc74c2a601220969f36e789a5e9f0ebe",
+          "version": "2.32-152"
+        }
+      ],
+      "fixed_versions": [
+        "2.32-152",
+        "2.33-276",
+        "2.34-526",
+        "2.35-400",
+        "2.36-245",
+        "2.37-173",
+        "2.38-213",
+        "2.39-287",
+        "2.40-217",
+        "2.41-122",
+        "2.42-50",
+        "2.43"
+      ],
+      "advisory_blob": "327311d53051b61b90093bea7bd4f6a6be714f04",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0003",
+      "cves": [
+        "CVE-2025-15281"
+      ],
+      "title": "wordexp with WRDE_REUSE and WRDE_APPEND may return uninitialized memory",
+      "public_date": "2026-01-20",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "8f2ece695d8822e9ecc63ecd157e90bf17a6fe65",
+          "version": "1.93-260"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "80cc58ea2de214f85b0a1d902a3b668ad2ecb302",
+          "version": "2.43"
+        },
+        {
+          "commit": "cbf39c26b25801e9bc88499b4fd361ac172d4125",
+          "version": "2.42-51"
+        },
+        {
+          "commit": "fb4db64a04ad6c96cd1fbb7e02eb59323b1f2ac2",
+          "version": "2.41-123"
+        },
+        {
+          "commit": "9fe8576664d43b87ca19401fb6a975e217e47623",
+          "version": "2.40-218"
+        },
+        {
+          "commit": "ce65d944e38a20cb70af2a48a4b8aa5d8fabe1cc",
+          "version": "2.39-288"
+        },
+        {
+          "commit": "d5409a1be010699794264162c551ba60f05ee6c3",
+          "version": "2.38-214"
+        },
+        {
+          "commit": "ff2b172803f6bbd897755d2ce83ec4323a1a15b3",
+          "version": "2.37-174"
+        },
+        {
+          "commit": "e97cfe2293ed097eb3d0b4c18274d22855e65130",
+          "version": "2.36-246"
+        },
+        {
+          "commit": "bb59339d02faebac534a87eea50c83c948f35b77",
+          "version": "2.35-401"
+        },
+        {
+          "commit": "2b656ff94d72f93c84d8da2e7c76456c1994f02e",
+          "version": "2.34-527"
+        },
+        {
+          "commit": "1d8ed2067a8a5d162a07670d0d063429679f17a0",
+          "version": "2.33-277"
+        },
+        {
+          "commit": "3a56c4ee4ea49b8f2391a2d8d6220013c4160a79",
+          "version": "2.32-153"
+        },
+        {
+          "commit": "28eb5caf895ced5d895cb02757e109004a2d33e5",
+          "version": "2.31-167"
+        }
+      ],
+      "fixed_versions": [
+        "2.31-167",
+        "2.32-153",
+        "2.33-277",
+        "2.34-527",
+        "2.35-401",
+        "2.36-246",
+        "2.37-174",
+        "2.38-214",
+        "2.39-288",
+        "2.40-218",
+        "2.41-123",
+        "2.42-51",
+        "2.43"
+      ],
+      "advisory_blob": "78115752d072f97588e95b9a507358709313fd71",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0004",
+      "cves": [
+        "CVE-2026-3904"
+      ],
+      "title": "nscd client crash on x86_64 under high nscd load",
+      "public_date": "2026-03-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "8804157ad9da39631703b92315460808eac86b0c",
+          "version": "2.36"
+        },
+        {
+          "commit": "5a8df6485c584e2b0e957ec6b9070437a724911a",
+          "version": "2.35-89"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "b712be52645282c706a5faa038242504feb06db5",
+          "version": "2.37"
+        },
+        {
+          "commit": "93967a2a7bbdcedb73e0b246713580c7c84d001e",
+          "version": "2.36-84"
+        },
+        {
+          "commit": "6bcd5d8e3668d52388a6e0580611749f93e6871f",
+          "version": "2.35-230"
+        }
+      ],
+      "fixed_versions": [
+        "2.35-230",
+        "2.36-84",
+        "2.37"
+      ],
+      "advisory_blob": "fd630dc59194b71bf93c742fed55ae761012efb9",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0005",
+      "cves": [
+        "CVE-2026-4437"
+      ],
+      "title": "gethostbyaddr and gethostbyaddr_r may incorrectly handle DNS response",
+      "public_date": "2026-03-20",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "32e5db37684ffcbc6ae34fcc6cdcf28670506baa",
+          "version": "2.34-323"
+        },
+        {
+          "commit": "def97e7f71a07517810f7263213d607e08ad21f1",
+          "version": "2.35-188"
+        },
+        {
+          "commit": "77f523c473878ec0051582ef15161c6982879095",
+          "version": "2.36-30"
+        },
+        {
+          "commit": "e32547d661a43da63368e488b6cfa9c53b4dcf92",
+          "version": "2.37"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "5c6fca0c62ce5bd6e68e259f138097756cbafd4d",
+          "version": "2.43-16"
+        },
+        {
+          "commit": "9f5f18aab40ec6b61fa49a007615e6077e9a979b",
+          "version": "2.44"
+        },
+        {
+          "commit": "3378fc21103902c2623d91ceb6fb9e4a330b0739",
+          "version": "2.34-536"
+        },
+        {
+          "commit": "86f5333d9002c562bfa68b5629fa6cf585bc1b4b",
+          "version": "2.35-410"
+        },
+        {
+          "commit": "fe7ce8f57442cbe647f3af1b3e35343e2ef437b3",
+          "version": "2.36-249"
+        },
+        {
+          "commit": "0cd6f8733d99d0fc6ebe52d0215cb09438246411",
+          "version": "2.37-177"
+        },
+        {
+          "commit": "1583ad96e53a879d7421f33eff5d08fecf9373b0",
+          "version": "2.38-217"
+        },
+        {
+          "commit": "5663ab0b833df187b15e7bb4b18173e22beb8bd1",
+          "version": "2.39-293"
+        },
+        {
+          "commit": "acf870165a07fb229e10e53b1fd53520e8c0cf9d",
+          "version": "2.40-222"
+        },
+        {
+          "commit": "dbd8335c8ce8af11226ee1514d7a020b15c63345",
+          "version": "2.41-131"
+        },
+        {
+          "commit": "8e863fb1c92360520704a69dc948be6bb4a17cb3",
+          "version": "2.42-58"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-536",
+        "2.35-410",
+        "2.36-249",
+        "2.37-177",
+        "2.38-217",
+        "2.39-293",
+        "2.40-222",
+        "2.41-131",
+        "2.42-58",
+        "2.43-16",
+        "2.44"
+      ],
+      "advisory_blob": "3e21e0dc26eb2b1284e24d03a6bffa54af69af7d",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0006",
+      "cves": [
+        "CVE-2026-4438"
+      ],
+      "title": "gethostbyaddr and gethostbyaddr_r return invalid DNS hostnames",
+      "public_date": "2026-03-20",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "32e5db37684ffcbc6ae34fcc6cdcf28670506baa",
+          "version": "2.34-323"
+        },
+        {
+          "commit": "def97e7f71a07517810f7263213d607e08ad21f1",
+          "version": "2.35-188"
+        },
+        {
+          "commit": "77f523c473878ec0051582ef15161c6982879095",
+          "version": "2.36-30"
+        },
+        {
+          "commit": "e32547d661a43da63368e488b6cfa9c53b4dcf92",
+          "version": "2.37"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "dd9945c0ba40d2dbc9eb7c99291ba6b69bd66718",
+          "version": "2.43-17"
+        },
+        {
+          "commit": "e10977481f4db4b2a3ce34fa4c3a1e26651ae312",
+          "version": "2.44"
+        },
+        {
+          "commit": "f32df842ab1c33c6b5a790396d161da871f97581",
+          "version": "2.34-537"
+        },
+        {
+          "commit": "d8a7579f2182bd08a57ab15f13e959a01ffd7193",
+          "version": "2.35-411"
+        },
+        {
+          "commit": "d549918c84928e2fb18a756d2c0e40da097da3fe",
+          "version": "2.36-250"
+        },
+        {
+          "commit": "d1c53ae1890645db0cb4b25af0d0fd1e312d6b82",
+          "version": "2.37-178"
+        },
+        {
+          "commit": "ef8b716316bdd056c62111cc8d3e06f502d42968",
+          "version": "2.38-218"
+        },
+        {
+          "commit": "9344c796f7a4ac8f2c59de63f3e1e936b51e817d",
+          "version": "2.39-294"
+        },
+        {
+          "commit": "df2bb178a5a6119bcf9775d8c16961bfc5042dc1",
+          "version": "2.40-223"
+        },
+        {
+          "commit": "502861645bb1baf650d58e2ddd6b230bc26676c9",
+          "version": "2.41-132"
+        },
+        {
+          "commit": "426378547e6ddead92f28f5558a124eb0821d2f9",
+          "version": "2.42-59"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-537",
+        "2.35-411",
+        "2.36-250",
+        "2.37-178",
+        "2.38-218",
+        "2.39-294",
+        "2.40-223",
+        "2.41-132",
+        "2.42-59",
+        "2.43-17",
+        "2.44"
+      ],
+      "advisory_blob": "c8daeed5cc60b95081d3d4e326ab978318d8d802",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0007",
+      "cves": [
+        "CVE-2026-4046"
+      ],
+      "title": "iconv crash due to assertion failure with untrusted input",
+      "public_date": "2026-03-12",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "0ecb606cb6cf65de1d9fc8a919bceb4be476c602",
+          "version": "2.3.3-1501"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "d6f08d1cf027f4eb2ba289a6cc66853722d4badc",
+          "version": "2.44"
+        },
+        {
+          "commit": "d1b721736c3ed68f27e9a3452b13853cbeb21910",
+          "version": "2.34-538"
+        },
+        {
+          "commit": "3d4199d1dd68e44bde696e8911cb9170e447f3c0",
+          "version": "2.35-412"
+        },
+        {
+          "commit": "7abd383d439dc348419a9fd526d42ea4591e8aaf",
+          "version": "2.36-252"
+        },
+        {
+          "commit": "ba37b7465239b5496b013dd5279b495a4a0f4eb5",
+          "version": "2.37-180"
+        },
+        {
+          "commit": "55b2c0820d47b5983b4210f96991f87f11ebe7c5",
+          "version": "2.38-221"
+        },
+        {
+          "commit": "3e13579841429c56ad5497e6562c47067d8a53b0",
+          "version": "2.39-296"
+        },
+        {
+          "commit": "f82c16babf26c9d4c46399111ed8383d84c93d67",
+          "version": "2.40-225"
+        },
+        {
+          "commit": "61737f43b1f0d9f64a6f16649625476b70f9f4d3",
+          "version": "2.41-135"
+        },
+        {
+          "commit": "f13c1bb0f97fbc12a6ba1ab5669ce561ea32b80a",
+          "version": "2.42-62"
+        },
+        {
+          "commit": "8362e8ce10b24068bacc19552c128dd10e082fd9",
+          "version": "2.43-22"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-538",
+        "2.35-412",
+        "2.36-252",
+        "2.37-180",
+        "2.38-221",
+        "2.39-296",
+        "2.40-225",
+        "2.41-135",
+        "2.42-62",
+        "2.43-22",
+        "2.44"
+      ],
+      "advisory_blob": "29917e40f84693948f1595be87b8e6bc6552ebe7",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0008",
+      "cves": [
+        "CVE-2026-5358"
+      ],
+      "title": "REJECTED: Static buffer overflow in deprecated nis_local_principal",
+      "public_date": "2026-04-10",
+      "rejected_date": "2026-04-22",
+      "affected_versions": [],
+      "fix_commits": [],
+      "fixed_versions": [],
+      "advisory_blob": "f7aad88cb9b98203a1b1d92d5ed6d8feca74151f",
+      "checked_on": "2026-12-26",
+      "verdict": "runtime-only",
+      "matches": [],
+      "manual_review": "Upstream rejected advisory; no fix commits published."
+    },
+    {
+      "id": "GLIBC-SA-2026-0009",
+      "cves": [
+        "CVE-2026-5450"
+      ],
+      "title": "scanf %mc off-by-one heap buffer overflow",
+      "public_date": "2026-03-19",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "874aa52349cc111d1f6ea5dff24bb14c306714e0",
+          "version": "2.7"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "839898777226a3ed88c0859f25ffe712519b4ead",
+          "version": "2.44"
+        },
+        {
+          "commit": "4070d808bea1c077eb7e7d52b52b91cae98205d5",
+          "version": "2.43-27"
+        },
+        {
+          "commit": "4ebd33dd77eabe8d4c45232bed4b42a31d2f9edc",
+          "version": "2.42-67"
+        },
+        {
+          "commit": "1a74f82eedaf0987eda1f522121e6a48fac502e7",
+          "version": "2.41-142"
+        },
+        {
+          "commit": "66fd860624adb49777dbb9611e0d44bc1b4783d1",
+          "version": "2.40-249"
+        },
+        {
+          "commit": "2a8f077b1e47c4a8951f0c3a896b622af8f6c4f0",
+          "version": "2.39-314"
+        },
+        {
+          "commit": "52864ef4f3ab37996aa029552be62ec7705a195e",
+          "version": "2.38-236"
+        },
+        {
+          "commit": "8fe86163d6af8e5027e4d9c485822570db8fdcff",
+          "version": "2.37-205"
+        },
+        {
+          "commit": "3b76066698107cfc638059b09e3f62eb14c499a8",
+          "version": "2.36-278"
+        },
+        {
+          "commit": "e1a3937a9e5f8803581ae957a781492b4d6ec851",
+          "version": "2.35-414"
+        },
+        {
+          "commit": "5a12756f5c967e392d587d32ee401cbf8595fccb",
+          "version": "2.34-540"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-540",
+        "2.35-414",
+        "2.36-278",
+        "2.37-205",
+        "2.38-236",
+        "2.39-314",
+        "2.40-249",
+        "2.41-142",
+        "2.42-67",
+        "2.43-27",
+        "2.44"
+      ],
+      "advisory_blob": "e1f3e7599c3105ad8fb0e1590fbbed55667698c8",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0010",
+      "cves": [
+        "CVE-2026-5928"
+      ],
+      "title": "Potential buffer under-read in ungetwc",
+      "public_date": "2026-03-17",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "d64b6ad07585b8a37e5fecc9a47fcee766d52ede",
+          "version": "2.1.1-89"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ef3bfb5f910011f3780cb06aa47e730035f53285",
+          "version": "2.44"
+        },
+        {
+          "commit": "2890b35cd361df2517525bf2c5f8c63f6f0d4a20",
+          "version": "2.43-26"
+        },
+        {
+          "commit": "b4bca35ab9e76890504c4dbdd5eaf15a93514580",
+          "version": "2.42-66"
+        },
+        {
+          "commit": "8941538b92a574a24e9308e164869239d2b0d845",
+          "version": "2.41-138"
+        },
+        {
+          "commit": "f781eca2a374d3759320e0dea8595b549eb8d823",
+          "version": "2.40-248"
+        },
+        {
+          "commit": "6506ea0cb185ce28811b2ce895fc72215822ab91",
+          "version": "2.39-313"
+        },
+        {
+          "commit": "7b697a816d8d5be9da0630ed5c2b24e09d69ec93",
+          "version": "2.38-235"
+        },
+        {
+          "commit": "9fd9cbf6cf7a3a40ea1844996e39fd4e7c692628",
+          "version": "2.37-204"
+        },
+        {
+          "commit": "27fa5cb40f8ff0ea19aede49142c6f7573a13e58",
+          "version": "2.36-277"
+        },
+        {
+          "commit": "ccbfb4956694d4d84799f54a98fa2a1f3ad73ca8",
+          "version": "2.35-413"
+        },
+        {
+          "commit": "f430c8f78ffafef57279b8f846d30499c3ffdbf7",
+          "version": "2.34-539"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-539",
+        "2.35-413",
+        "2.36-277",
+        "2.37-204",
+        "2.38-235",
+        "2.39-313",
+        "2.40-248",
+        "2.41-138",
+        "2.42-66",
+        "2.43-26",
+        "2.44"
+      ],
+      "advisory_blob": "a5f234e4e809eb5d6e629ff697ddf601bf7f2d3c",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0011",
+      "cves": [
+        "CVE-2026-5435"
+      ],
+      "title": "Potential buffer overflow in ns_sprintrrf TSIG handling path",
+      "public_date": "2026-04-02",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "b43b13ac2544b11f35be301d1589b51a8473e32b",
+          "version": "2.2"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ca44a6609c29a683b03575fa035c6d17aa591e72",
+          "version": "2.44"
+        },
+        {
+          "commit": "e64ae5a591f0604b7504df4df631857bb11cc78b",
+          "version": "2.43-42"
+        },
+        {
+          "commit": "299e1d25c32c5f9ef78ddd6cbfd0c6a09a1f4227",
+          "version": "2.42-80"
+        },
+        {
+          "commit": "0e8c56b386d72ba2ddf15784423f2e894c63a241",
+          "version": "2.41-149"
+        },
+        {
+          "commit": "7c768c7f48ff433ab30897f8aec87d1e1b1bfa7b",
+          "version": "2.40-254"
+        },
+        {
+          "commit": "612e5632b395f0e30d80a273fe87ef943377f12d",
+          "version": "2.39-319"
+        },
+        {
+          "commit": "cf6d8bbdec987777618861f4acdbdbd5aff640e4",
+          "version": "2.38-241"
+        },
+        {
+          "commit": "0cf9aa741c732d7713a07da8039980053b7608a2",
+          "version": "2.37-210"
+        },
+        {
+          "commit": "95b329080ff208efb0d60f90df7a95c72ff70075",
+          "version": "2.36-283"
+        },
+        {
+          "commit": "d5cb07fe1911133e0708dced0ffb23c6295136ad",
+          "version": "2.35-419"
+        },
+        {
+          "commit": "9de7a7177bf1651c24cd23533d9b19fa15b9148f",
+          "version": "2.34-545"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-545",
+        "2.35-419",
+        "2.36-283",
+        "2.37-210",
+        "2.38-241",
+        "2.39-319",
+        "2.40-254",
+        "2.41-149",
+        "2.42-80",
+        "2.43-42",
+        "2.44"
+      ],
+      "advisory_blob": "cc59414bec807227fe09adde60835a6808cdd975",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0012",
+      "cves": [
+        "CVE-2026-6238"
+      ],
+      "title": "Buffer overread in ns_printrrf with corrupted RDATA field",
+      "public_date": "2026-04-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "ee188d555b8c32ad9704a7440cab400af967292f",
+          "version": "1.90"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ca44a6609c29a683b03575fa035c6d17aa591e72",
+          "version": "2.44"
+        },
+        {
+          "commit": "a7b60d23bbb56eaef59f4962e4140062e552600a",
+          "version": "2.44"
+        },
+        {
+          "commit": "e64ae5a591f0604b7504df4df631857bb11cc78b",
+          "version": "2.43-42"
+        },
+        {
+          "commit": "3a418da6a3938756763980541e440dbdd46900fb",
+          "version": "2.43-43"
+        },
+        {
+          "commit": "299e1d25c32c5f9ef78ddd6cbfd0c6a09a1f4227",
+          "version": "2.42-80"
+        },
+        {
+          "commit": "cb4c62448047c043981deea84e5e01eccf8b36d4",
+          "version": "2.42-81"
+        },
+        {
+          "commit": "0e8c56b386d72ba2ddf15784423f2e894c63a241",
+          "version": "2.41-149"
+        },
+        {
+          "commit": "05e1eaea619072a92ff1f5fefe1ac2dd5758829c",
+          "version": "2.41-150"
+        },
+        {
+          "commit": "7c768c7f48ff433ab30897f8aec87d1e1b1bfa7b",
+          "version": "2.40-254"
+        },
+        {
+          "commit": "d7ff6ae865632016bda5b294721a034dd3953f70",
+          "version": "2.40-255"
+        },
+        {
+          "commit": "612e5632b395f0e30d80a273fe87ef943377f12d",
+          "version": "2.39-319"
+        },
+        {
+          "commit": "7f02afe224b94b7afd45dd07395bece7b77d7d59",
+          "version": "2.39-320"
+        },
+        {
+          "commit": "cf6d8bbdec987777618861f4acdbdbd5aff640e4",
+          "version": "2.38-241"
+        },
+        {
+          "commit": "4c65675a8b6272f75d3c67c1530835af31d87a76",
+          "version": "2.38-242"
+        },
+        {
+          "commit": "0cf9aa741c732d7713a07da8039980053b7608a2",
+          "version": "2.37-210"
+        },
+        {
+          "commit": "f0ddb83cdb936daca0c14dc588150944390d767f",
+          "version": "2.37-211"
+        },
+        {
+          "commit": "95b329080ff208efb0d60f90df7a95c72ff70075",
+          "version": "2.36-283"
+        },
+        {
+          "commit": "753daf38bbd306f5d8d8552c29835b2e10c06725",
+          "version": "2.36-284"
+        },
+        {
+          "commit": "d5cb07fe1911133e0708dced0ffb23c6295136ad",
+          "version": "2.35-419"
+        },
+        {
+          "commit": "20c43deb17e097dc07739173d535e7a74e7db5f1",
+          "version": "2.35-420"
+        },
+        {
+          "commit": "9de7a7177bf1651c24cd23533d9b19fa15b9148f",
+          "version": "2.34-545"
+        },
+        {
+          "commit": "0fc4cee3f042032dd9263769e3767fa64a510390",
+          "version": "2.34-546"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-545",
+        "2.34-546",
+        "2.35-419",
+        "2.35-420",
+        "2.36-283",
+        "2.36-284",
+        "2.37-210",
+        "2.37-211",
+        "2.38-241",
+        "2.38-242",
+        "2.39-319",
+        "2.39-320",
+        "2.40-254",
+        "2.40-255",
+        "2.41-149",
+        "2.41-150",
+        "2.42-80",
+        "2.42-81",
+        "2.43-42",
+        "2.43-43",
+        "2.44"
+      ],
+      "advisory_blob": "040ca2fb64bcf0382ee01421afc5f78c992b9c07",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0013",
+      "cves": [
+        "CVE-2026-6791"
+      ],
+      "title": "Potential stack-based buffer clash during tilde expansion in wordexp",
+      "public_date": "2026-06-22",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "344af000e1d6e9c7882b9bc48e71cb3f1b5fc03c",
+          "version": "2.2.3-114"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "07c24f35392b727e6100d33edfdf811a6c68c218",
+          "version": "2.44"
+        },
+        {
+          "commit": "dae425b554207f7c4599c7fac707ad4c08545674",
+          "version": "2.43-45"
+        },
+        {
+          "commit": "7414631f8aec8b9cee1a8311506e1fdcd9b94c0d",
+          "version": "2.42-83"
+        },
+        {
+          "commit": "965b580070b8184b0dd390800d9194291a600e67",
+          "version": "2.41-152"
+        },
+        {
+          "commit": "ca6c81125a985a1685a6ecc346cff3a98e549ecf",
+          "version": "2.40-257"
+        },
+        {
+          "commit": "4477fa001c8c07df023d5ebed5f81d9c17a76e1a",
+          "version": "2.39-322"
+        },
+        {
+          "commit": "fcac458c66a9323e3973c39436b15899cb7dee4b",
+          "version": "2.38-244"
+        },
+        {
+          "commit": "93ec466e927f839b38507a51d4ac1e9ca25cc8b9",
+          "version": "2.37-213"
+        },
+        {
+          "commit": "3f8b4b13d921e8e0e84e7de5823f5b218cef062e",
+          "version": "2.36-286"
+        },
+        {
+          "commit": "321ceb5ab59c696015aed266927e7d1ae035403a",
+          "version": "2.35-422"
+        },
+        {
+          "commit": "41e271e877eb50159425f498e8ce52cdfa04f5bf",
+          "version": "2.34-548"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-548",
+        "2.35-422",
+        "2.36-286",
+        "2.37-213",
+        "2.38-244",
+        "2.39-322",
+        "2.40-257",
+        "2.41-152",
+        "2.42-83",
+        "2.43-45",
+        "2.44"
+      ],
+      "advisory_blob": "8129206f62e86ea0cb5bd791378f967c74b3a813",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0014",
+      "cves": [
+        "CVE-2026-6368"
+      ],
+      "title": "wordexp with WRDE_APPEND may result in an invalid call to free()",
+      "public_date": "2026-07-14",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "8f2ece695d8822e9ecc63ecd157e90bf17a6fe65",
+          "version": "1.93-260"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "e2cefe16c37a617df9f11407cb00a272a6098823",
+          "version": "2.44"
+        },
+        {
+          "commit": "a388c4002d42d83f2858897c947308df648310b1",
+          "version": "2.43-48"
+        },
+        {
+          "commit": "8be3551ccb4e17e93ad82152de56d2c90de21f97",
+          "version": "2.42-84"
+        },
+        {
+          "commit": "dfc8ef388ef7856f318ade7dec501f92ce54f9e3",
+          "version": "2.41-153"
+        },
+        {
+          "commit": "8571ab8d42646d44da439b243e0f6875742b36b0",
+          "version": "2.40-258"
+        },
+        {
+          "commit": "0c4e430c8c2b133c6bc1cc56ac4ee7da82c598ba",
+          "version": "2.39-323"
+        },
+        {
+          "commit": "3599193c4da4b1a169710768673c25f402ef8024",
+          "version": "2.38-245"
+        },
+        {
+          "commit": "59740677565cf60a21cfc8117bbb40c4c7e8244d",
+          "version": "2.37-214"
+        },
+        {
+          "commit": "f07476e2fa562672d9643ad82b1fca5dad4ae567",
+          "version": "2.36-287"
+        },
+        {
+          "commit": "1895905785a3ddb533346a0ee6c7c5f01f99ccd0",
+          "version": "2.35-423"
+        },
+        {
+          "commit": "979ad67d8f7787bd5a51eb5d549d24dccda7dcd3",
+          "version": "2.34-549"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-549",
+        "2.35-423",
+        "2.36-287",
+        "2.37-214",
+        "2.38-245",
+        "2.39-323",
+        "2.40-258",
+        "2.41-153",
+        "2.42-84",
+        "2.43-48",
+        "2.44"
+      ],
+      "advisory_blob": "98e8633ca529200d529e2b39ac346ff72845a8a9",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0015",
+      "cves": [
+        "CVE-2026-18374"
+      ],
+      "title": "Buffer overflow in fopen mode argument processing",
+      "public_date": "2026-08-27",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "129d706d77587e4d6627cc1ebef9be0f7cbc65f0",
+          "version": "2.2.4"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "9765a538ebf8661a6e5578e01e35a3dd30db7eb4",
+          "version": "2.45"
+        },
+        {
+          "commit": "cca93e5d88d3d4ed073c03100467696f652269e7",
+          "version": "2.45"
+        },
+        {
+          "commit": "b977d4ee716e4ea39f19929a6aa4be6798c0e7af",
+          "version": "2.34-555"
+        },
+        {
+          "commit": "5f9822839b9c9bd99fca11b59ee6e3f5cd517d53",
+          "version": "2.34-556"
+        },
+        {
+          "commit": "2f9cbbbea4a83f4610ab7967219ff85a065a210e",
+          "version": "2.35-429"
+        },
+        {
+          "commit": "5d9b1b3a6a9e802c606a59c05247efeff0bce821",
+          "version": "2.35-430"
+        },
+        {
+          "commit": "5e6ea909eba9456deead37456d803d30dbca48d8",
+          "version": "2.36-293"
+        },
+        {
+          "commit": "1854bd704edb890794a0af94588f40bfe01d9856",
+          "version": "2.36-294"
+        },
+        {
+          "commit": "9648c57ef3476d283b495c845782fd04c8d00bff",
+          "version": "2.37-221"
+        },
+        {
+          "commit": "aa8db98a1b04fc4319dbad5a5f06ac8825d51ed0",
+          "version": "2.37-222"
+        },
+        {
+          "commit": "0ad68471d8843fdd1c68be1acb7f1c74ff66eb12",
+          "version": "2.38-252"
+        },
+        {
+          "commit": "b69ef93f992e131242f71126a89a54af8cf1055a",
+          "version": "2.38-253"
+        },
+        {
+          "commit": "5475e4147c1a0521777b0badad690bad6c2c451c",
+          "version": "2.39-330"
+        },
+        {
+          "commit": "12cee4cbb6f75da2bafeb25bba4b40a7c95f0360",
+          "version": "2.39-331"
+        },
+        {
+          "commit": "d862cfd894ce1e1ec3d0bf46f5dbd4179c81cc48",
+          "version": "2.40-265"
+        },
+        {
+          "commit": "71523e8f7fea1dd19faf20aa76adad6e6ae18c45",
+          "version": "2.40-266"
+        },
+        {
+          "commit": "f806c45178dbca3be08a25cc5dd6d5542ce84a59",
+          "version": "2.41-160"
+        },
+        {
+          "commit": "5dd252cf1d113644b3679f5a158e9ef20217865e",
+          "version": "2.41-161"
+        },
+        {
+          "commit": "2ba6f4c063e9b2d451e25e758d704f33b5d958a6",
+          "version": "2.42-91"
+        },
+        {
+          "commit": "552849c43c8f14b35af3c0496502748b9c549a2a",
+          "version": "2.42-92"
+        },
+        {
+          "commit": "72351055c6a1328c1ce2c06b72b8a4e3ebe0ef08",
+          "version": "2.43-62"
+        },
+        {
+          "commit": "20b3e8717652bdc2f89c99c4cc6e38d56a754866",
+          "version": "2.43-63"
+        },
+        {
+          "commit": "0b4e41fc51e6aba6216a908961b49b0622b47fa0",
+          "version": "2.44-39"
+        },
+        {
+          "commit": "30950ce64dbc29db0aedf1d46b6b8eb70b360f0c",
+          "version": "2.44-40"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-555",
+        "2.34-556",
+        "2.35-429",
+        "2.35-430",
+        "2.36-293",
+        "2.36-294",
+        "2.37-221",
+        "2.37-222",
+        "2.38-252",
+        "2.38-253",
+        "2.39-330",
+        "2.39-331",
+        "2.40-265",
+        "2.40-266",
+        "2.41-160",
+        "2.41-161",
+        "2.42-91",
+        "2.42-92",
+        "2.43-62",
+        "2.43-63",
+        "2.44-39",
+        "2.44-40",
+        "2.45"
+      ],
+      "advisory_blob": "613fa0a33acae274ec226feaaa346aed2036e908",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0016",
+      "cves": [
+        "CVE-2026-89092"
+      ],
+      "title": "Stack overflow in nscd due to unbounded alloca use",
+      "public_date": "2026-09-10",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "d19687d6ebc545b633e14c07429f7892a599d0b9",
+          "version": "2.3.4"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "cbf59b836645b6ac69ad8c47a560598bc4942ecc",
+          "version": "2.45"
+        },
+        {
+          "commit": "c90398e00571476711792baacb6d92bd2a7b6891",
+          "version": "2.44-55"
+        },
+        {
+          "commit": "e51efbc44f228425a405b805637d80ef81dc2345",
+          "version": "2.43-72"
+        },
+        {
+          "commit": "9ff7ecb4cd1c12c6b8b24653ecf44841fb866be5",
+          "version": "2.42-102"
+        },
+        {
+          "commit": "fa3ea0362354af7370abb5fe8c6f31a32a73af8e",
+          "version": "2.41-166"
+        },
+        {
+          "commit": "a8f87c2f3ebd8674876fc5a504a8cbe16429260c",
+          "version": "2.40-270"
+        },
+        {
+          "commit": "9a2d68ffcdef893342e4f3da888c0d84ffae02bf",
+          "version": "2.39-335"
+        },
+        {
+          "commit": "2d43340bc680dc8b25b44c3b0dceec6153141520",
+          "version": "2.38-257"
+        },
+        {
+          "commit": "a1072ef6e3af79c43231e39213f707d0e32df39c",
+          "version": "2.37-226"
+        },
+        {
+          "commit": "1110c91cdb8e64bd962b3579cad59eb2ea0989e2",
+          "version": "2.36-298"
+        },
+        {
+          "commit": "b1f4d92d6842277aac505d9e0555da85a08b5ee0",
+          "version": "2.35-434"
+        },
+        {
+          "commit": "4e9580793f072947677320a0e8f31f923a879264",
+          "version": "2.34-560"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-560",
+        "2.35-434",
+        "2.36-298",
+        "2.37-226",
+        "2.38-257",
+        "2.39-335",
+        "2.40-270",
+        "2.41-166",
+        "2.42-102",
+        "2.43-72",
+        "2.44-55",
+        "2.45"
+      ],
+      "advisory_blob": "d04f305e5652d20952d6afac48e82e165f5c4fe8",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0017",
+      "cves": [
+        "CVE-2026-19499"
+      ],
+      "title": "Buffer overflow in strfmon and strfmon_l right-justification padding",
+      "public_date": "2026-08-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "e88b9f0e5cc50cab57a299dc7efe1a4eb385161d",
+          "version": "2.37"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "b090cf226ff65b913e41536f1f573f500855615c",
+          "version": "2.45"
+        },
+        {
+          "commit": "6a8a47b75e56530a0e71b131799dd32d60362b4c",
+          "version": "2.37-217"
+        },
+        {
+          "commit": "6dcea74a40273431783f97743b037890a60b3d2b",
+          "version": "2.38-248"
+        },
+        {
+          "commit": "28c79025c213c9c732e682b1bc44e801b2ca3468",
+          "version": "2.39-326"
+        },
+        {
+          "commit": "7ad5f202f9aaa6114c3785cae24de2a3b5d365c4",
+          "version": "2.40-261"
+        },
+        {
+          "commit": "5256941bc811248670eda4636dccd0a390d34dec",
+          "version": "2.41-156"
+        },
+        {
+          "commit": "6ad255db1dad9f2761935d3125b5bc7fa0e6128f",
+          "version": "2.42-87"
+        },
+        {
+          "commit": "713998bf001027c2507cb56f9d1c73e46a6bad0b",
+          "version": "2.43-54"
+        },
+        {
+          "commit": "63b53df549451a5d69fcba6d7612ea99f517e8e3",
+          "version": "2.44-29"
+        }
+      ],
+      "fixed_versions": [
+        "2.37-217",
+        "2.38-248",
+        "2.39-326",
+        "2.40-261",
+        "2.41-156",
+        "2.42-87",
+        "2.43-54",
+        "2.44-29",
+        "2.45"
+      ],
+      "advisory_blob": "eb1966a4273b478f33c55ce287dc3fbed986c06f",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0018",
+      "cves": [
+        "CVE-2026-19542"
+      ],
+      "title": "Stack-based out-of-bounds write in tdelete during tree rebalancing",
+      "public_date": "2026-08-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "993b3242cdc37152fbbc7fbd5ce22b2734b04b23",
+          "version": "1.93-194"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "e2789c46e3bfdcd67a82bea9946b315c179e83d3",
+          "version": "2.45"
+        },
+        {
+          "commit": "d6ff274313d79feb864cc10eb775b91c817a67e9",
+          "version": "2.44-26"
+        },
+        {
+          "commit": "0afa34adb0fd9d756d1fe745064272e9b9aadbdc",
+          "version": "2.43-51"
+        },
+        {
+          "commit": "2ea357280d82dab462851419a2338d940516a37e",
+          "version": "2.42-85"
+        },
+        {
+          "commit": "9318c2571576017d280a31b7b9ab576c9b696b1a",
+          "version": "2.41-154"
+        },
+        {
+          "commit": "d8d7197c4175d997ce3c65e0f8f925dcfb8deb71",
+          "version": "2.40-260"
+        },
+        {
+          "commit": "82ef31ef72b54367ac711b8e9a500e64d8a45a7c",
+          "version": "2.39-325"
+        },
+        {
+          "commit": "e51386549a74db9727b22a96e2f0fc5d1377437b",
+          "version": "2.38-247"
+        },
+        {
+          "commit": "7df44db5d8c8e071b2f264ac9b7085b47ab0e402",
+          "version": "2.37-216"
+        },
+        {
+          "commit": "b4e7176bd0e1a833dde7a8a861be2b73ceae3d37",
+          "version": "2.36-289"
+        },
+        {
+          "commit": "6d2d5e8545ddc41933cbf925d18d20d7f46d8691",
+          "version": "2.35-425"
+        },
+        {
+          "commit": "fe0d0f156522f4812f9993419c34249933b17379",
+          "version": "2.34-551"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-551",
+        "2.35-425",
+        "2.36-289",
+        "2.37-216",
+        "2.38-247",
+        "2.39-325",
+        "2.40-260",
+        "2.41-154",
+        "2.42-85",
+        "2.43-51",
+        "2.44-26",
+        "2.45"
+      ],
+      "advisory_blob": "178058488133e7439301ce4eb2ea3034040e1696",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0019",
+      "cves": [
+        "CVE-2026-77117"
+      ],
+      "title": "SHIFT_JISX0213 decoding may hang on crafted input",
+      "public_date": "2026-08-21",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "93a568aaba1d3da3497102dfe1eeb81070a24c1c",
+          "version": "2.2.4-823"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "68d94bbe50b7577d48998107d632ef3a0df050e3",
+          "version": "2.45"
+        },
+        {
+          "commit": "6f9b2bfa500bf5d1cff5d990adfff4b71298dadd",
+          "version": "2.44-30"
+        },
+        {
+          "commit": "138c43f0180945b014e284a87b332d4d8237f537",
+          "version": "2.43-55"
+        },
+        {
+          "commit": "67db60ee152d221782d2ae915268871d3e06a007",
+          "version": "2.42-88"
+        },
+        {
+          "commit": "e43e46f94398b3de446fec11da1e7633ea5202ec",
+          "version": "2.41-157"
+        },
+        {
+          "commit": "aa09be794f744746d48e780689862d443c230886",
+          "version": "2.40-262"
+        },
+        {
+          "commit": "2e188387ee0b1bb26bad113ec81ab3a7e85a4de0",
+          "version": "2.39-327"
+        },
+        {
+          "commit": "c1d82fe3beca4efb954ff2db82b1a486e4dbf9d1",
+          "version": "2.38-249"
+        },
+        {
+          "commit": "e0e79165ce0b40b65ee414f90f7f828518f087db",
+          "version": "2.37-218"
+        },
+        {
+          "commit": "920b3fbbd7773f826a198be6ca5e98d96d52481d",
+          "version": "2.36-290"
+        },
+        {
+          "commit": "a77cf5e19bf7a8b3966eba81c1f0db596690c2b6",
+          "version": "2.35-426"
+        },
+        {
+          "commit": "d1c3b9aa523c4106d63f3fd9d4a5af93fe294f31",
+          "version": "2.34-552"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-552",
+        "2.35-426",
+        "2.36-290",
+        "2.37-218",
+        "2.38-249",
+        "2.39-327",
+        "2.40-262",
+        "2.41-157",
+        "2.42-88",
+        "2.43-55",
+        "2.44-30",
+        "2.45"
+      ],
+      "advisory_blob": "a93358d2564fa8fd27898d5ff6d6cc05b57f564b",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0020",
+      "cves": [
+        "CVE-2026-80489"
+      ],
+      "title": "EUC_JISX0213 decoding may hang on crafted input",
+      "public_date": "2026-08-26",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "93a568aaba1d3da3497102dfe1eeb81070a24c1c",
+          "version": "2.2.4-823"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "4dafa087ff5fe7df45bd37dc727e988da6b8c935",
+          "version": "2.45"
+        },
+        {
+          "commit": "cb61572ea3f773e1e1978f6c412cc36a30acdb0c",
+          "version": "2.44-31"
+        },
+        {
+          "commit": "3ad1bbd8f94a207efb108a38d434695eab8a1831",
+          "version": "2.43-56"
+        },
+        {
+          "commit": "87c2795cf6a7584e351036ab43e74b03ccc54a83",
+          "version": "2.42-89"
+        },
+        {
+          "commit": "ec116a0fbedcc860631e525e70b409cf295f27da",
+          "version": "2.41-158"
+        },
+        {
+          "commit": "c7f5a67c805a58c6ddfa052093bdeced59f6aeda",
+          "version": "2.40-263"
+        },
+        {
+          "commit": "5e854717be2353b3b5d9ab8d15683724f734a531",
+          "version": "2.39-328"
+        },
+        {
+          "commit": "de0cf6fb37050320f96bec0fedaf84ecdd34998c",
+          "version": "2.38-250"
+        },
+        {
+          "commit": "0830d44fe8038e91fc5f87acb3caa5246690662a",
+          "version": "2.37-219"
+        },
+        {
+          "commit": "afc75ec81de7011293752745789059ace1723569",
+          "version": "2.36-291"
+        },
+        {
+          "commit": "544a00b2179f66a8b2d8d2659e6cc475530d693e",
+          "version": "2.35-427"
+        },
+        {
+          "commit": "edcc8ffa792799b91e2e8058057a8f56432f3f94",
+          "version": "2.34-553"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-553",
+        "2.35-427",
+        "2.36-291",
+        "2.37-219",
+        "2.38-250",
+        "2.39-328",
+        "2.40-263",
+        "2.41-158",
+        "2.42-89",
+        "2.43-56",
+        "2.44-31",
+        "2.45"
+      ],
+      "advisory_blob": "7c2ab952f23d95560780d6096742d61018408f78",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0021",
+      "cves": [
+        "CVE-2026-8674"
+      ],
+      "title": "Assertion failure in the DNS stub resolver with a long search domain",
+      "public_date": "2023-11-07",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "3f853f22c87f0b671c0366eb290919719fa56c0e",
+          "version": "2.26"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "506ea57086bfb9ce3daff1c14246a1cb532aba0a",
+          "version": "2.45"
+        },
+        {
+          "commit": "d62fa7162f7f583620092c951eee08310dbc0e79",
+          "version": "2.34-557"
+        },
+        {
+          "commit": "aee7094c884670a3a7a2ec35b96db22127e281b9",
+          "version": "2.35-431"
+        },
+        {
+          "commit": "809a315554ee71ed4468d11f0c4f67796280bc4f",
+          "version": "2.36-295"
+        },
+        {
+          "commit": "bedd7cc909a3e22207b22542cb17d892ca0dce58",
+          "version": "2.37-223"
+        },
+        {
+          "commit": "9c0d2a8a46e9232c4e81318a1a4d09af6733cc8e",
+          "version": "2.38-254"
+        },
+        {
+          "commit": "442ac058e97738cf4adb91776b015fc6f0139b93",
+          "version": "2.39-332"
+        },
+        {
+          "commit": "78307c113135d46ad77f118354de610b516b75f2",
+          "version": "2.40-267"
+        },
+        {
+          "commit": "c97fdd483232a831829aaff458a212307f1bf4bc",
+          "version": "2.41-163"
+        },
+        {
+          "commit": "c0c8a45dee30c8089822d859575a3ad4324b15ff",
+          "version": "2.42-99"
+        },
+        {
+          "commit": "d6c6dd71c63411229e3a39cb4946546acd22a668",
+          "version": "2.43-70"
+        },
+        {
+          "commit": "1f5026241027260e9280039698bca031484c82ad",
+          "version": "2.44-48"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-557",
+        "2.35-431",
+        "2.36-295",
+        "2.37-223",
+        "2.38-254",
+        "2.39-332",
+        "2.40-267",
+        "2.41-163",
+        "2.42-99",
+        "2.43-70",
+        "2.44-48",
+        "2.45"
+      ],
+      "advisory_blob": "967f3304177f5a56a1d863980bac4a7f43e0c56d",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0022",
+      "cves": [
+        "CVE-2026-86805"
+      ],
+      "title": "AT_SECURE programs may load attacker-controlled code via $ORIGIN",
+      "public_date": "2026-07-06",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "47c3cd7a74e8c089d60d603afce6d9cf661178d6",
+          "version": "2.13-113"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ed0c137b97eb940b4b64981e84ed806d3276edd9",
+          "version": "2.45"
+        },
+        {
+          "commit": "6b48c0b29c359dfa84c09c32373a48c8f663c304",
+          "version": "2.44-49"
+        },
+        {
+          "commit": "5307600ab985d7b12d34541f49c7b9003553d1d5",
+          "version": "2.34-559"
+        },
+        {
+          "commit": "cb6b44eac82762da6b244657a1b0f59af5b8e282",
+          "version": "2.35-433"
+        },
+        {
+          "commit": "ec67d1012d1cb1d85d69a712286b0667dde9003d",
+          "version": "2.36-297"
+        },
+        {
+          "commit": "0d81660874a2c0f4a23d276a971a358d4fc632ef",
+          "version": "2.37-225"
+        },
+        {
+          "commit": "646b1179baabf7e91121eed9e6486776ee3496ca",
+          "version": "2.38-256"
+        },
+        {
+          "commit": "c975328e4fcc7f9ee2d592b36fdc37eeeabb0ce7",
+          "version": "2.39-334"
+        },
+        {
+          "commit": "e9cd298e780c2e99647ee46baa046bb00b2bdfae",
+          "version": "2.40-269"
+        },
+        {
+          "commit": "629565b0c91dc326ac622b05982f21a374cd03c4",
+          "version": "2.41-165"
+        },
+        {
+          "commit": "58927d6ca643e6c5b00625d7b5b323f7e14dc791",
+          "version": "2.42-101"
+        },
+        {
+          "commit": "533e1c955c7bb9b761749751ec743b46c6bd2238",
+          "version": "2.43-74"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-559",
+        "2.35-433",
+        "2.36-297",
+        "2.37-225",
+        "2.38-256",
+        "2.39-334",
+        "2.40-269",
+        "2.41-165",
+        "2.42-101",
+        "2.43-74",
+        "2.44-49",
+        "2.45"
+      ],
+      "advisory_blob": "322af2269f5b8180e280cb30eb300a530e645b50",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0023",
+      "cves": [
+        "CVE-2026-95818"
+      ],
+      "title": "AT_SECURE program buffer overflow via $ORIGIN processing",
+      "public_date": "2026-08-14",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "47c3cd7a74e8c089d60d603afce6d9cf661178d6",
+          "version": "2.13-113"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ed0c137b97eb940b4b64981e84ed806d3276edd9",
+          "version": "2.45"
+        },
+        {
+          "commit": "5307600ab985d7b12d34541f49c7b9003553d1d5",
+          "version": "2.34-559"
+        },
+        {
+          "commit": "cb6b44eac82762da6b244657a1b0f59af5b8e282",
+          "version": "2.35-433"
+        },
+        {
+          "commit": "ec67d1012d1cb1d85d69a712286b0667dde9003d",
+          "version": "2.36-297"
+        },
+        {
+          "commit": "0d81660874a2c0f4a23d276a971a358d4fc632ef",
+          "version": "2.37-225"
+        },
+        {
+          "commit": "646b1179baabf7e91121eed9e6486776ee3496ca",
+          "version": "2.38-256"
+        },
+        {
+          "commit": "c975328e4fcc7f9ee2d592b36fdc37eeeabb0ce7",
+          "version": "2.39-334"
+        },
+        {
+          "commit": "e9cd298e780c2e99647ee46baa046bb00b2bdfae",
+          "version": "2.40-269"
+        },
+        {
+          "commit": "629565b0c91dc326ac622b05982f21a374cd03c4",
+          "version": "2.41-165"
+        },
+        {
+          "commit": "58927d6ca643e6c5b00625d7b5b323f7e14dc791",
+          "version": "2.42-101"
+        },
+        {
+          "commit": "533e1c955c7bb9b761749751ec743b46c6bd2238",
+          "version": "2.43-74"
+        },
+        {
+          "commit": "6b48c0b29c359dfa84c09c32373a48c8f663c304",
+          "version": "2.44-49"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-559",
+        "2.35-433",
+        "2.36-297",
+        "2.37-225",
+        "2.38-256",
+        "2.39-334",
+        "2.40-269",
+        "2.41-165",
+        "2.42-101",
+        "2.43-74",
+        "2.44-49",
+        "2.45"
+      ],
+      "advisory_blob": "4664f5219c0d0b389924654d6ef1e426c786c0a6",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0024",
+      "cves": [
+        "CVE-2026-97399"
+      ],
+      "title": "One-byte overread in strncasecmp on Power8",
+      "public_date": "2026-09-28",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "c8376f3e07602aaef9cb843bb73cb5f2b860634a",
+          "version": "2.23.90-474"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "e622f82ea8797704ac8f761f88ed3e429e97fedd",
+          "version": "2.45"
+        },
+        {
+          "commit": "57e5af90ff5054111e80acea50a6f96d0d0f366d",
+          "version": "2.34-561"
+        },
+        {
+          "commit": "ab85ede1c7f69d2ea94547a315a0ebbfc04b2073",
+          "version": "2.35-435"
+        },
+        {
+          "commit": "9eec9c8f59d696bb3d60fb68e8b043680d339d58",
+          "version": "2.36-299"
+        },
+        {
+          "commit": "900af32a29f2e108ac1ee58bc0c24b0a9bab6a76",
+          "version": "2.37-227"
+        },
+        {
+          "commit": "002e583ff61947f54fccc1a21b5a2e5946b1b87d",
+          "version": "2.38-258"
+        },
+        {
+          "commit": "d7d9cd623e152d804897281e5e6a15e65e66826f",
+          "version": "2.39-336"
+        },
+        {
+          "commit": "a5df7fc4b83f2d63e2258194a22c46f9754cdb20",
+          "version": "2.40-271"
+        },
+        {
+          "commit": "f247c0a2fb5b3e48a771d2d23efc9a45c64e957d",
+          "version": "2.41-167"
+        },
+        {
+          "commit": "e39d4ded3f28903fd2a504da8dfd136bcd285477",
+          "version": "2.42-103"
+        },
+        {
+          "commit": "562cd7badd3f9edd74b68316439f910f6f7c4c1f",
+          "version": "2.43-75"
+        },
+        {
+          "commit": "34106fee698c83eb0af71d4d0381e66b399be746",
+          "version": "2.44-57"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-561",
+        "2.35-435",
+        "2.36-299",
+        "2.37-227",
+        "2.38-258",
+        "2.39-336",
+        "2.40-271",
+        "2.41-167",
+        "2.42-103",
+        "2.43-75",
+        "2.44-57",
+        "2.45"
+      ],
+      "advisory_blob": "90f160bc4c7389e58805ceda378a92615c629c59",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0025",
+      "cves": [
+        "CVE-2026-84243"
+      ],
+      "title": "gettext: Directory traversal via the LANGUAGE environment variable",
+      "public_date": "2014-07-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "24906b43b9bd9108aef17d18dfbb8764212085f7",
+          "version": "1.09-261"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "03067f3c5e39aec5ec250a44bc1b395a1afd45e8",
+          "version": "2.45"
+        },
+        {
+          "commit": "438677ef498552b28c2060060c9e3947373f1e2c",
+          "version": "2.44-77"
+        },
+        {
+          "commit": "45e49b1ea2e58dc06d372adf346f9e8cac4ff767",
+          "version": "2.43-81"
+        },
+        {
+          "commit": "f4fa8bf4cd845d837a44e11cbc1f301b3c390735",
+          "version": "2.42-110"
+        },
+        {
+          "commit": "bbdd55995f66a155ac043a49a8084e2414f96cde",
+          "version": "2.41-173"
+        },
+        {
+          "commit": "7506abf7a852c0e9aa0013000bb87235fb9b3944",
+          "version": "2.40-272"
+        },
+        {
+          "commit": "80e1623933558cd8f3ce055398fd627c7f598f01",
+          "version": "2.39-337"
+        },
+        {
+          "commit": "9fa2a0e0706eee76397f7d0215ff682595acfc2e",
+          "version": "2.38-259"
+        },
+        {
+          "commit": "7056813153b65007064d820998cbdb036e21d700",
+          "version": "2.37-228"
+        },
+        {
+          "commit": "9f5618167ace74d8b548f527bd399b1acd7fa695",
+          "version": "2.36-300"
+        },
+        {
+          "commit": "c2b1651cab83e16189c7ebbf8a0496432c0c11d5",
+          "version": "2.35-436"
+        },
+        {
+          "commit": "939c46daad7a813014bdb2b9ca7e060a48416fe6",
+          "version": "2.34-562"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-562",
+        "2.35-436",
+        "2.36-300",
+        "2.37-228",
+        "2.38-259",
+        "2.39-337",
+        "2.40-272",
+        "2.41-173",
+        "2.42-110",
+        "2.43-81",
+        "2.44-77",
+        "2.45"
+      ],
+      "advisory_blob": "98183e0dc203a888c7efec48b02364bc717b5e7c",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0026",
+      "cves": [
+        "CVE-2026-122054"
+      ],
+      "title": "BIG-HKSCS decoding hang on crafted input",
+      "public_date": "2020-03-27",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "f22bc486c1ce5e92380a0d06b98fbba639d170e4",
+          "version": "2.17.90-786"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "c580e6466d6da8262820cdbad19f32c5546226cf",
+          "version": "2.32"
+        }
+      ],
+      "fixed_versions": [
+        "2.32"
+      ],
+      "advisory_blob": "e780f32273c6e3746bc365914237757f80909322",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0027",
+      "cves": [
+        "CVE-2026-115819"
+      ],
+      "title": "scanf %s and %[ one-byte buffer overflow in wide character conversion",
+      "public_date": "2026-11-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "d64b6ad07585b8a37e5fecc9a47fcee766d52ede",
+          "version": "2.2"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "3ccbe46830772e17c460a1d28a884a7c59b03d35",
+          "version": "2.45"
+        },
+        {
+          "commit": "063fdd4c7e034dfc1a0f14dbf3a9718a502033cf",
+          "version": "2.44-79"
+        },
+        {
+          "commit": "124e9adcd407737f0462aa4ba38a37678e8941ec",
+          "version": "2.43-83"
+        },
+        {
+          "commit": "f30ac9a9b85be387052f2eb3899fcda52f9f77a1",
+          "version": "2.42-112"
+        },
+        {
+          "commit": "759bf2d1d3d2c3826f315dd88ee4a595d2aa9d88",
+          "version": "2.41-175"
+        },
+        {
+          "commit": "2facd1fab78532729343ccc54ee3a6702cf00898",
+          "version": "2.40-236"
+        },
+        {
+          "commit": "c0ebe959a30ee2832caaad6507c38594734fe77c",
+          "version": "2.39-303"
+        },
+        {
+          "commit": "8f25efbe9bb30580efc87d0ead9dfa91fb564a1d",
+          "version": "2.38-225"
+        },
+        {
+          "commit": "8362f838259c67d4fed489d9a4157341251d7f42",
+          "version": "2.37-194"
+        },
+        {
+          "commit": "546566003f88e70118301fe5bc4d7cef135d0145",
+          "version": "2.36-266"
+        },
+        {
+          "commit": "21da1d54787c3233dbfd735f86db8a246eff0edd",
+          "version": "2.35-402"
+        },
+        {
+          "commit": "0508e164b03d878f185a376f28ded2e3de968198",
+          "version": "2.34-528"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-528",
+        "2.35-402",
+        "2.36-266",
+        "2.37-194",
+        "2.38-225",
+        "2.39-303",
+        "2.40-236",
+        "2.41-175",
+        "2.42-112",
+        "2.43-83",
+        "2.44-79",
+        "2.45"
+      ],
+      "advisory_blob": "a45ad1edbbd06604bac94d70efec0f69b5647f32",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0028",
+      "cves": [
+        "CVE-2026-100290"
+      ],
+      "title": "Double free after allocation failure in regcomp and regexec",
+      "public_date": "2026-09-08",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "3b0bdc723579a7c6df2cace0115a6ca0977d73f9",
+          "version": "2.2.4-631"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "2a605083deb2c26e93b3be9943f5139e932c9f96",
+          "version": "2.45"
+        },
+        {
+          "commit": "fcfb867c58ab5dc402a072fe23534fa3b8ff2616",
+          "version": "2.44-78"
+        },
+        {
+          "commit": "e6ae66ce3e8dc6dae0877c4147ead3f4dfbadae4",
+          "version": "2.43-82"
+        },
+        {
+          "commit": "93816c09e29f356e0ad2871a487f0ae8e0582445",
+          "version": "2.42-111"
+        },
+        {
+          "commit": "92b93a3bc26c9f56e8347bc47ec047f9639fc6da",
+          "version": "2.41-174"
+        },
+        {
+          "commit": "7e6b0af755e6087d08d85aebe8a1574e5ba40f7c",
+          "version": "2.40-244"
+        },
+        {
+          "commit": "b8a1c7f44cb1a5184bb28526fac0b13718a0c577",
+          "version": "2.39-309"
+        },
+        {
+          "commit": "0cec682fd493a9c848253792ab6250b1b448ed04",
+          "version": "2.38-231"
+        },
+        {
+          "commit": "5275202b4c108208b1ca6fa43e7c402c408b6010",
+          "version": "2.37-200"
+        },
+        {
+          "commit": "e1eca19380cd86025f30938b199366ccab951c26",
+          "version": "2.36-273"
+        },
+        {
+          "commit": "a3aa033c88d1e5da2ef3c6e68cf28449339eba0f",
+          "version": "2.35-408"
+        },
+        {
+          "commit": "7fb7f800e070bc4fdce99fb45f973f0c3e470227",
+          "version": "2.34-534"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-534",
+        "2.35-408",
+        "2.36-273",
+        "2.37-200",
+        "2.38-231",
+        "2.39-309",
+        "2.40-244",
+        "2.41-174",
+        "2.42-111",
+        "2.43-82",
+        "2.44-78",
+        "2.45"
+      ],
+      "advisory_blob": "564d80be1909b0ead61e152af28d6113660b6425",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0029",
+      "cves": [
+        "CVE-2026-121757"
+      ],
+      "title": "CP949 decoder may read past input",
+      "public_date": "2020-11-17",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "918b9d72a9980efd4622bd25506da9531a952dbe",
+          "version": "2.0.92-117"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "ceaaea8ac1c18c829db40be6cee4895d03d905b3",
+          "version": "2.45"
+        },
+        {
+          "commit": "a19add984c222ca8da3a788990126a05e358b97f",
+          "version": "2.44-95"
+        },
+        {
+          "commit": "c35a0335cad5f6d0a48f38b59c08610e2e166711",
+          "version": "2.43-101"
+        },
+        {
+          "commit": "35ddda351d47eefacbae47d2c42674694b0470ec",
+          "version": "2.42-119"
+        },
+        {
+          "commit": "cc68b2840b1db99ea520f8a59232d854eb4ba28e",
+          "version": "2.41-183"
+        },
+        {
+          "commit": "e0255667219930c97d74f497449d8bd50de27968",
+          "version": "2.40-274"
+        },
+        {
+          "commit": "291aa680d8d24fe391e49f2c3b08dd8228e769da",
+          "version": "2.39-339"
+        },
+        {
+          "commit": "71b8df7cd8a20211f6d4fb056ea6be77ea1bad50",
+          "version": "2.38-261"
+        },
+        {
+          "commit": "6d4e5d14a09d9a871f1cb9686959c7ebba4c1942",
+          "version": "2.37-230"
+        },
+        {
+          "commit": "1b358741e5c44475380805e1732ffed8fab969c0",
+          "version": "2.36-302"
+        },
+        {
+          "commit": "ca3f55d6cfa4df647e440eeee61381aa05fd2ac6",
+          "version": "2.35-438"
+        },
+        {
+          "commit": "760820d0a8d3a362c2c345137a48a691599c3ee3",
+          "version": "2.34-564"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-564",
+        "2.35-438",
+        "2.36-302",
+        "2.37-230",
+        "2.38-261",
+        "2.39-339",
+        "2.40-274",
+        "2.41-183",
+        "2.42-119",
+        "2.43-101",
+        "2.44-95",
+        "2.45"
+      ],
+      "advisory_blob": "a62fa4c1859162e590de08c75afd73eba0c2eaa7",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0030",
+      "cves": [
+        "CVE-2026-121758"
+      ],
+      "title": "ISO-2022-CN-EXT decoder may read past input",
+      "public_date": "2020-10-21",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "c0d99958f9f329400d25040b3d422fa937522b65",
+          "version": "2.1.93-124"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "170ee485fa89b95c3bb7d5606c9812c6c100c9be",
+          "version": "2.45"
+        },
+        {
+          "commit": "625054f30f0e7a961519f045f2364aa3ca6c1c6b",
+          "version": "2.44-83"
+        },
+        {
+          "commit": "5f7cc102a78ec9d1a1ba678e4f2a1c4ede9721fa",
+          "version": "2.43-87"
+        },
+        {
+          "commit": "85a0a0562a51c7778918f77ae4bf82e3459eefc0",
+          "version": "2.42-113"
+        },
+        {
+          "commit": "e9a244233876ecaa18f6f7a63400965cad1123e8",
+          "version": "2.41-177"
+        },
+        {
+          "commit": "18597484d1b4ad50d8a869994af23033551f4330",
+          "version": "2.40-237"
+        },
+        {
+          "commit": "d542541863123191cdf6335b171b024a969d8b49",
+          "version": "2.39-304"
+        },
+        {
+          "commit": "1970e818af7db730047cebef16f106963c06c270",
+          "version": "2.38-226"
+        },
+        {
+          "commit": "dfdb4ab05a0df20f596cc1b7579980c570673e6c",
+          "version": "2.37-195"
+        },
+        {
+          "commit": "be465ea217ccc7443a3abfc2bbec009f09327308",
+          "version": "2.36-267"
+        },
+        {
+          "commit": "c136e91d8a15e7ac8e3784fc06414c5e0431441c",
+          "version": "2.35-403"
+        },
+        {
+          "commit": "1af8be0e2ac673a0fe7ec9d7932e283b446880d5",
+          "version": "2.34-529"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-529",
+        "2.35-403",
+        "2.36-267",
+        "2.37-195",
+        "2.38-226",
+        "2.39-304",
+        "2.40-237",
+        "2.41-177",
+        "2.42-113",
+        "2.43-87",
+        "2.44-83",
+        "2.45"
+      ],
+      "advisory_blob": "1174b09e6e8f7caab147512021bc24988c37deef",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0031",
+      "cves": [
+        "CVE-2026-124024"
+      ],
+      "title": "IBM1390/IBM1399 encoders may read past input",
+      "public_date": "2020-10-29",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "0ecb606cb6cf65de1d9fc8a919bceb4be476c602",
+          "version": "2.3.3-1501"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "77fe280828e85ac329e5644e8546440e9c1b0453",
+          "version": "2.45"
+        },
+        {
+          "commit": "18d998ebe1af122188e5b08f6904f38a0d2ec217",
+          "version": "2.44-93"
+        },
+        {
+          "commit": "33dd058451411ee2438c495559f8e471dab96da4",
+          "version": "2.43-99"
+        },
+        {
+          "commit": "47559c920d1fb3b870589afb98a4b28c90b00765",
+          "version": "2.42-117"
+        },
+        {
+          "commit": "8f7b82ca53acc6740da5fc9abca73076efdef339",
+          "version": "2.41-181"
+        },
+        {
+          "commit": "73995ef8af25621d2a9e4296976b90a5c1574ef6",
+          "version": "2.40-273"
+        },
+        {
+          "commit": "a44e104fe685c730ea43612fae39ba77b4d2d973",
+          "version": "2.39-338"
+        },
+        {
+          "commit": "6453fad6f66a703de978e42744120166875cb59f",
+          "version": "2.38-260"
+        },
+        {
+          "commit": "4b909c27b963db975cc7d7019dd3e46eed3e7719",
+          "version": "2.37-229"
+        },
+        {
+          "commit": "8ed4fc50504d7a6e043c62a9616f15cc91f625a8",
+          "version": "2.36-301"
+        },
+        {
+          "commit": "b077e9164e1c335dde7383c55f1827305d11b785",
+          "version": "2.35-437"
+        },
+        {
+          "commit": "024dd606ea1f774a3f8c0f70bd89ec1e86452511",
+          "version": "2.34-563"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-563",
+        "2.35-437",
+        "2.36-301",
+        "2.37-229",
+        "2.38-260",
+        "2.39-338",
+        "2.40-273",
+        "2.41-181",
+        "2.42-117",
+        "2.43-99",
+        "2.44-93",
+        "2.45"
+      ],
+      "advisory_blob": "516c765739497ca1234ebf97399e0adc3fcc9185",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0032",
+      "cves": [
+        "CVE-2026-126765"
+      ],
+      "title": "Double free after allocation failure in glob",
+      "public_date": "2026-11-11",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "28f540f45bbacd939bfd07f213bcad2bf730b1bf",
+          "version": "1.09"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "b21dfcc4121b9a1b46e6f3cdafa6994824ed6fb0",
+          "version": "2.45"
+        },
+        {
+          "commit": "809fd7179d4391debd553459e58c414ef59a32c8",
+          "version": "2.44-87"
+        },
+        {
+          "commit": "95a049c9ef23f6ea3bf8404519504561146c5c89",
+          "version": "2.43-92"
+        },
+        {
+          "commit": "cf16a6933ca5cb55928fe39cd3d50530a7a7237f",
+          "version": "2.42-116"
+        },
+        {
+          "commit": "8ce0d03441c00092fb8388be62a9f0138d7ec86a",
+          "version": "2.41-180"
+        },
+        {
+          "commit": "1b4290b8765e3926d3d2c09053bf6eea04e59782",
+          "version": "2.40-240"
+        },
+        {
+          "commit": "34688bd97ea6c6fb101ae553cebe03378cbe9fe0",
+          "version": "2.39-307"
+        },
+        {
+          "commit": "595fe1fdc9909a1eb77cc507b0be1684855804e6",
+          "version": "2.38-229"
+        },
+        {
+          "commit": "4795408f3ef33d995e5876ad7611f16881460b04",
+          "version": "2.37-198"
+        },
+        {
+          "commit": "4e99c64c655292c62f05e7464a9449f578a81956",
+          "version": "2.36-270"
+        },
+        {
+          "commit": "167c790a28af8f0b91b198420729e51114eb4539",
+          "version": "2.35-406"
+        },
+        {
+          "commit": "cceaaef2a2d0ddb24fae455e8e2217fd849b18b2",
+          "version": "2.34-532"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-532",
+        "2.35-406",
+        "2.36-270",
+        "2.37-198",
+        "2.38-229",
+        "2.39-307",
+        "2.40-240",
+        "2.41-180",
+        "2.42-116",
+        "2.43-92",
+        "2.44-87",
+        "2.45"
+      ],
+      "advisory_blob": "19da994f82f9c54ac6e196918cf73cb8449b049a",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0033",
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "title": "Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET",
+      "public_date": "2026-12-08",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "c90a2db6e0c4661091a9c5b1454a9beffc611e9e",
+          "version": "glibc-2.1.9000-385"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "360590d3b2339f1418e82806c334a3dffc7313e7",
+          "version": "2.45"
+        },
+        {
+          "commit": "dbfe61f146a2360cae7c1a02f1b2df7cdb053269",
+          "version": "2.44-98"
+        },
+        {
+          "commit": "6570e979ffea228a65f43ac56f01b641d138f882",
+          "version": "2.43-104"
+        },
+        {
+          "commit": "52413b8eddd0e14bd558a4e20a50639867972717",
+          "version": "2.42-123"
+        },
+        {
+          "commit": "d9087f90b8422f76ce07aec025668fb15b3e519b",
+          "version": "2.41-186"
+        },
+        {
+          "commit": "8042da2f3ff7cfb82138067d524b2cfc0511065e",
+          "version": "2.40-276"
+        },
+        {
+          "commit": "33f8312522b07750cfbab8f1533b71f4e2c61f11",
+          "version": "2.39-341"
+        },
+        {
+          "commit": "2ac4bf00e0a23f9b4e74b75a7dac076fbc5b1793",
+          "version": "2.38-263"
+        },
+        {
+          "commit": "f4fd9ae87afb6ceecfb8b838687b599f7d630d92",
+          "version": "2.37-232"
+        },
+        {
+          "commit": "2b751cf94f07df7f2381de0db1c4dbdd9c63bad4",
+          "version": "2.36-304"
+        },
+        {
+          "commit": "80c48b60b9aa3568ef89118de84386ba75734229",
+          "version": "2.35-440"
+        },
+        {
+          "commit": "be95f7699dce0ad9516d9cabaeee4b68d4e49607",
+          "version": "2.34-566"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-566",
+        "2.35-440",
+        "2.36-304",
+        "2.37-232",
+        "2.38-263",
+        "2.39-341",
+        "2.40-276",
+        "2.41-186",
+        "2.42-123",
+        "2.43-104",
+        "2.44-98",
+        "2.45"
+      ],
+      "advisory_blob": "024c1fbb26b159a0aa62e3998b8371dc85ae78e9",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0034",
+      "cves": [
+        "CVE-2026-145112"
+      ],
+      "title": "Double free after allocation failure in regcomp and regexec",
+      "public_date": "2026-12-08",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "ac3d553b8b5bcfbc7a13bd746966036422cf5275",
+          "version": "2.2.4-1065"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "99fe2488cf890734b900bc825183f80e59c62fa8",
+          "version": "2.45"
+        },
+        {
+          "commit": "7a7432bf063144d8b581fb62b64bbb13daa12ddd",
+          "version": "2.44-102"
+        },
+        {
+          "commit": "4abc1ca3c4a15e0e8afbe935df1e28838e87ab9d",
+          "version": "2.43-106"
+        },
+        {
+          "commit": "f972f705f27ec11547f163cdd6e10b5074cc463d",
+          "version": "2.42-125"
+        },
+        {
+          "commit": "e54d25883d80ecd66515fbbaeb6d64cf215d08eb",
+          "version": "2.41-188"
+        },
+        {
+          "commit": "68c3b4f0616207b45d552ae9997aa9f99f20b393",
+          "version": "2.40-241"
+        },
+        {
+          "commit": "99bab4aa753d28c8fa081ba67063dc9b07b54f0c",
+          "version": "2.39-308"
+        },
+        {
+          "commit": "7c3b68a4f9c40fbaade20242bf163f8a1b942aca",
+          "version": "2.38-230"
+        },
+        {
+          "commit": "627a1d9f0386e20ffa6a44417891a584c3e9f5bb",
+          "version": "2.37-199"
+        },
+        {
+          "commit": "649b0e4daf203a23b93fc140101280bcd1fbea59",
+          "version": "2.36-272"
+        },
+        {
+          "commit": "92b2bacc8a203a9189500128b0ae2ff6408c5f1f",
+          "version": "2.35-407"
+        },
+        {
+          "commit": "7a94382283db981f42856cf031a0e66ea66801a9",
+          "version": "2.34-533"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-533",
+        "2.35-407",
+        "2.36-272",
+        "2.37-199",
+        "2.38-230",
+        "2.39-308",
+        "2.40-241",
+        "2.41-188",
+        "2.42-125",
+        "2.43-106",
+        "2.44-102",
+        "2.45"
+      ],
+      "advisory_blob": "dd0a44b38cb84e75879a82cdec64ac660b65f5c9",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0035",
+      "cves": [
+        "CVE-2026-146837"
+      ],
+      "title": "catopen: Directory traversal via the LANG environment variable",
+      "public_date": "2026-12-08",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "a641835acd28fabf507c5a99d7805c694c2ec7e3",
+          "version": "1.09-573"
+        }
+      ],
+      "fix_commits": [],
+      "fixed_versions": [],
+      "advisory_blob": "1b992ee168478e71a4c0d24e633b5d123b35a1df",
+      "checked_on": "2026-12-26",
+      "verdict": "runtime-only",
+      "matches": [],
+      "manual_review": "Coordinator scope review (2026-12-26): catopen (catgets/) is implemented in libc.so and is not among this repository's startup or nonshared inputs. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
+    },
+    {
+      "id": "GLIBC-SA-2026-0036",
+      "cves": [
+        "CVE-2026-146838"
+      ],
+      "title": "Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset",
+      "public_date": "2026-12-08",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "f5f52655ceb5152d79ca88db5293fa1136969303",
+          "version": "1.93-178"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "622b721b2376ca512bcc4e671c26f1de9555d9a8",
+          "version": "2.45"
+        },
+        {
+          "commit": "72f64a83d56c1cf5108b6d991d5750e00570944b",
+          "version": "2.44-97"
+        },
+        {
+          "commit": "8918113131ae0403606d5c2933d22dd950dd59c0",
+          "version": "2.43-103"
+        },
+        {
+          "commit": "9e2dfdbdc76198af6aeb8d50ecb264f869694181",
+          "version": "2.42-122"
+        },
+        {
+          "commit": "a5784142dc8f96c5f4b467cdc743b62c7d7d8413",
+          "version": "2.41-185"
+        },
+        {
+          "commit": "24c052fe5c8098bc80daa383e17ffa73a312f07b",
+          "version": "2.40-275"
+        },
+        {
+          "commit": "26951ab77e03ecdceeb5d8d8fe59a8b08c56a3aa",
+          "version": "2.39-340"
+        },
+        {
+          "commit": "c8b82ee213864cde592d33aee27f12b6eaec9d00",
+          "version": "2.38-262"
+        },
+        {
+          "commit": "f877956672b3107991019f2d3390d32c41ae0964",
+          "version": "2.37-231"
+        },
+        {
+          "commit": "9230d6187263c5d5dab7483794ebd88acb9b9765",
+          "version": "2.36-303"
+        },
+        {
+          "commit": "bf9ae410e7f87518474d69c7d4a289767c951ecf",
+          "version": "2.35-439"
+        },
+        {
+          "commit": "97d9b69403cb49d57162a2a0565d41b89de878cd",
+          "version": "2.34-565"
+        }
+      ],
+      "fixed_versions": [
+        "2.34-565",
+        "2.35-439",
+        "2.36-303",
+        "2.37-231",
+        "2.38-262",
+        "2.39-340",
+        "2.40-275",
+        "2.41-185",
+        "2.42-122",
+        "2.43-103",
+        "2.44-97",
+        "2.45"
+      ],
+      "advisory_blob": "d6c9646e5efe7b4254756d4ff87e3cd8ae59fc0a",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    },
+    {
+      "id": "GLIBC-SA-2026-0037",
+      "cves": [
+        "CVE-2026-148716"
+      ],
+      "title": "Potential buffer overread with crafted DNS response and RES_NOAAAA",
+      "public_date": "2026-12-09",
+      "rejected_date": null,
+      "affected_versions": [
+        {
+          "commit": "f282cdbe7f436c75864e5640a409a10485e9abb2",
+          "version": "2.36"
+        }
+      ],
+      "fix_commits": [
+        {
+          "commit": "6aa93817a5ed753f1cf00a082b68cab455786452",
+          "version": "2.45"
+        },
+        {
+          "commit": "130a7a71ac164a3f1027acd4f0448eb77f903423",
+          "version": "2.44-107"
+        },
+        {
+          "commit": "a518d1764e21ccfbff2bda2d55da2b4872c7fe4c",
+          "version": "2.43-111"
+        },
+        {
+          "commit": "22bacba48f19ed4d61bf840429f0b304429a2c0c",
+          "version": "2.42-130"
+        },
+        {
+          "commit": "b79b2b10f115556533021a9aa31e8bf9752e0d30",
+          "version": "2.41-193"
+        },
+        {
+          "commit": "ab325a5c7e76033d6da81df88c844c8c852197d0",
+          "version": "2.40-247"
+        },
+        {
+          "commit": "361681d783f369257ab106e363f1b9a637d8ac4f",
+          "version": "2.39-312"
+        },
+        {
+          "commit": "696be13f52bdb454bb5b901f1362dc9e7b410056",
+          "version": "2.38-234"
+        },
+        {
+          "commit": "7fa3c4bf475ef0feacf2512f49c3b4a7231ade43",
+          "version": "2.37-203"
+        },
+        {
+          "commit": "fd8a0c885e4092d6561a3bbfd4a28022d101d857",
+          "version": "2.36-276"
+        }
+      ],
+      "fixed_versions": [
+        "2.36-276",
+        "2.37-203",
+        "2.38-234",
+        "2.39-312",
+        "2.40-247",
+        "2.41-193",
+        "2.42-130",
+        "2.43-111",
+        "2.44-107",
+        "2.45"
+      ],
+      "advisory_blob": "15e612e8afa497ff98aa16197be7d6b266f17396",
+      "checked_on": "2026-12-26",
+      "matches": [],
+      "verdict": "runtime-only"
+    }
+  ],
+  "commit_files": {
+    "002e583ff61947f54fccc1a21b5a2e5946b1b87d": [
+      "NEWS",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "00ae4f10b504bc4564e9f22f00907093f1ab9338": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "011293b4fd748cdd6f95874ba2b6aba9a3df8bff": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "024dd606ea1f774a3f8c0f70bd89ec1e86452511": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "03067f3c5e39aec5ec250a44bc1b395a1afd45e8": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "0487893d5c5bc6710d83d7c3152d888a0339559e": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "0508e164b03d878f185a376f28ded2e3de968198": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "05e1eaea619072a92ff1f5fefe1ac2dd5758829c": [
+      "resolv/ns_print.c"
+    ],
+    "063fdd4c7e034dfc1a0f14dbf3a9718a502033cf": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "06a70769fd0b2e1f2a3085ad50ab620282bd77b3": [
+      "sysdeps/powerpc/powerpc64/le/power10/strcmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp.c"
+    ],
+    "07b9521fc6369d000216b96562ff7c0ed32a16c4": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-grouping3.c",
+      "stdio-common/vfprintf-process-arg.c"
+    ],
+    "07c24f35392b727e6100d33edfdf811a6c68c218": [
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "0830d44fe8038e91fc5f87acb3caa5246690662a": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "0ad68471d8843fdd1c68be1acb7f1c74ff66eb12": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "0afa34adb0fd9d756d1fe745064272e9b9aadbdc": [
+      "misc/tsearch.c"
+    ],
+    "0b4e41fc51e6aba6216a908961b49b0622b47fa0": [
+      "libio/fileops.c"
+    ],
+    "0c4e430c8c2b133c6bc1cc56ac4ee7da82c598ba": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "0c76c951620f9e12df2a89b2c684878b55bb6795": [
+      "sysdeps/powerpc/powerpc64/le/power10/strcmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp.c"
+    ],
+    "0cd6f8733d99d0fc6ebe52d0215cb09438246411": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "0cec682fd493a9c848253792ab6250b1b448ed04": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "0cf9aa741c732d7713a07da8039980053b7608a2": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "0d81660874a2c0f4a23d276a971a358d4fc632ef": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "0e8c56b386d72ba2ddf15784423f2e894c63a241": [
+      "resolv/ns_print.c"
+    ],
+    "0fc4cee3f042032dd9263769e3767fa64a510390": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "1056e5b4c3f2d90ed2b4a55f96add28da2f4c8fa": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "1110c91cdb8e64bd962b3579cad59eb2ea0989e2": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "124e9adcd407737f0462aa4ba38a37678e8941ec": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "1263d583d2e28afb8be53f8d6922f0842036f35d": [
+      "nscd/netgroupcache.c"
+    ],
+    "12cee4cbb6f75da2bafeb25bba4b40a7c95f0360": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "130a7a71ac164a3f1027acd4f0448eb77f903423": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "138c43f0180945b014e284a87b332d4d8237f537": [
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "15808c77b35319e67ee0dc8f984a9a1a434701bc": [
+      "sysdeps/powerpc/powerpc64/le/power10/strcmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp.c"
+    ],
+    "1583ad96e53a879d7421f33eff5d08fecf9373b0": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "15c9839a0b853f552b4ed9047841b6223f3c104d": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "167c790a28af8f0b91b198420729e51114eb4539": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "17092c0311f954e6f3c010f73ce3a78c24ac279a": [
+      "nss/Makefile",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "170ee485fa89b95c3bb7d5606c9812c6c100c9be": [
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "1854bd704edb890794a0af94588f40bfe01d9856": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "18597484d1b4ad50d8a869994af23033551f4330": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "1895905785a3ddb533346a0ee6c7c5f01f99ccd0": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "18d998ebe1af122188e5b08f6904f38a0d2ec217": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "1970e818af7db730047cebef16f106963c06c270": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "1a74f82eedaf0987eda1f522121e6a48fac502e7": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "1af8be0e2ac673a0fe7ec9d7932e283b446880d5": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "1b358741e5c44475380805e1732ffed8fab969c0": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "1b4290b8765e3926d3d2c09053bf6eea04e59782": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "1bc1832cfc74c2a601220969f36e789a5e9f0ebe": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "1d8ed2067a8a5d162a07670d0d063429679f17a0": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "1e16d0096d80a6e12d5bfa8e0aafdd13c47efd65": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "1e2c1ea4307197ccece0cda574bcfebf9080894c": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "1ec499b16573ed84223c5ec93964734b8c078555": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "1f5026241027260e9280039698bca031484c82ad": [
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "1f94122289a9bf7dba573f5d60327aaa2b85cf2e": [
+      "nscd/netgroupcache.c"
+    ],
+    "20b3e8717652bdc2f89c99c4cc6e38d56a754866": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "20c43deb17e097dc07739173d535e7a74e7db5f1": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "21da1d54787c3233dbfd735f86db8a246eff0edd": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "22955ad85186ee05834e47e665056148ca07699c": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "22bacba48f19ed4d61bf840429f0b304429a2c0c": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "23514c72b780f3da097ecf33a793b7ba9c2070d2": [
+      "misc/Makefile",
+      "misc/syslog.c",
+      "misc/tst-syslog-long-progname.c",
+      "misc/tst-syslog-long-progname.root/postclean.req"
+    ],
+    "24c052fe5c8098bc80daa383e17ffa73a312f07b": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "26951ab77e03ecdceeb5d8d8fe59a8b08c56a3aa": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "27fa5cb40f8ff0ea19aede49142c6f7573a13e58": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "2890b35cd361df2517525bf2c5f8c63f6f0d4a20": [
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "28c79025c213c9c732e682b1bc44e801b2ca3468": [
+      "NEWS",
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "28eb5caf895ced5d895cb02757e109004a2d33e5": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "291aa680d8d24fe391e49f2c3b08dd8228e769da": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "299e1d25c32c5f9ef78ddd6cbfd0c6a09a1f4227": [
+      "resolv/ns_print.c"
+    ],
+    "2a605083deb2c26e93b3be9943f5139e932c9f96": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "2a8f077b1e47c4a8951f0c3a896b622af8f6c4f0": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "2ac4bf00e0a23f9b4e74b75a7dac076fbc5b1793": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "2ae9446c1b7a3064743b4a51c0bbae668ee43e4c": [
+      "nscd/netgroupcache.c"
+    ],
+    "2b58cba076e912961ceaa5fa58588e4b10f791c0": [
+      "misc/syslog.c"
+    ],
+    "2b656ff94d72f93c84d8da2e7c76456c1994f02e": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "2b751cf94f07df7f2381de0db1c4dbdd9c63bad4": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "2ba6f4c063e9b2d451e25e758d704f33b5d958a6": [
+      "libio/fileops.c"
+    ],
+    "2bc9d7c002bdac38b5c2a3f11b78e309d7765b83": [
+      "misc/syslog.c"
+    ],
+    "2c77e52108a58956c9f674b36e1f59a4e3fdcf4d": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "2d43340bc680dc8b25b44c3b0dceec6153141520": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "2e188387ee0b1bb26bad113ec81ab3a7e85a4de0": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "2ea357280d82dab462851419a2338d940516a37e": [
+      "misc/tsearch.c"
+    ],
+    "2eb180377b96771b8368b0915669c8c7b267e739": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "2ef7850279b2931caf6d6d6743ebaa91839e1cf7": [
+      "elf/dl-support.c"
+    ],
+    "2f9cbbbea4a83f4610ab7967219ff85a065a210e": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "2facd1fab78532729343ccc54ee3a6702cf00898": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "304ce5fe466c4762b21b36c26926a4657b59b53e": [
+      "nscd/netgroupcache.c"
+    ],
+    "30950ce64dbc29db0aedf1d46b6b8eb70b360f0c": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "31da30f23cddd36db29d5b6a1c7619361b271fb4": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "31eb872cb21449832ab47ad5db83281d240e1d03": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "321ceb5ab59c696015aed266927e7d1ae035403a": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "329c775788b2c9ff3da774ccf59fba7b6b8ff08e": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "3378fc21103902c2623d91ceb6fb9e4a330b0739": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "33dd058451411ee2438c495559f8e471dab96da4": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "33f8312522b07750cfbab8f1533b71f4e2c61f11": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "34106fee698c83eb0af71d4d0381e66b399be746": [
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "34688bd97ea6c6fb101ae553cebe03378cbe9fe0": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "35018c0fd20eac9ceaf60060fed2745b3177359d": [
+      "elf/dl-support.c"
+    ],
+    "3599193c4da4b1a169710768673c25f402ef8024": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "35ddda351d47eefacbae47d2c42674694b0470ec": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "360590d3b2339f1418e82806c334a3dffc7313e7": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "361681d783f369257ab106e363f1b9a637d8ac4f": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "36280d1ce5e245aabefb877fe4d3c6cff95dabfa": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "3703c32a8d304c1ee12126134ce69be965f38000": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "394eae338199078b7961b051c191539870742d7b": [
+      "nscd/netgroupcache.c"
+    ],
+    "3a418da6a3938756763980541e440dbdd46900fb": [
+      "resolv/ns_print.c"
+    ],
+    "3a56c4ee4ea49b8f2391a2d8d6220013c4160a79": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "3ad1bbd8f94a207efb108a38d434695eab8a1831": [
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "3b76066698107cfc638059b09e3f62eb14c499a8": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "3be3728df2f1912c80abd3288bc6e3a25ad679e4": [
+      "elf/dl-support.c"
+    ],
+    "3ccbe46830772e17c460a1d28a884a7c59b03d35": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "3d4199d1dd68e44bde696e8911cb9170e447f3c0": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "3e13579841429c56ad5497e6562c47067d8a53b0": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "3ed195a8ec89da281e3c4bf887a13d281b72d8f4": [
+      "nscd/netgroupcache.c"
+    ],
+    "3f8b4b13d921e8e0e84e7de5823f5b218cef062e": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "4070d808bea1c077eb7e7d52b52b91cae98205d5": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "41e271e877eb50159425f498e8ce52cdfa04f5bf": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "426378547e6ddead92f28f5558a124eb0821d2f9": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "42a5a940c974d02540c8da26d6374c744d148cb9": [
+      "sysdeps/powerpc/powerpc64/le/power10/strncmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp.c"
+    ],
+    "4370bef52b0f3f3652c6aa13d7a9bb3ac079746d": [
+      "nscd/netgroupcache.c"
+    ],
+    "438677ef498552b28c2060060c9e3947373f1e2c": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "442ac058e97738cf4adb91776b015fc6f0139b93": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "4473d1b87d04b25cdd0e0354814eeaa421328268": [
+      "nss/Makefile",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "4477fa001c8c07df023d5ebed5f81d9c17a76e1a": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "453e6b8dbab935257eb0802b0c97bca6b67ba30e": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "45e49b1ea2e58dc06d372adf346f9e8cac4ff767": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "47559c920d1fb3b870589afb98a4b28c90b00765": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "4795408f3ef33d995e5876ad7611f16881460b04": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "49125ffc8e1674dc2a100dfdc5b78796f22e16f2": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "499d1ccafccfe64df1b88deea2fa84d8180e8e8f": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "4abc1ca3c4a15e0e8afbe935df1e28838e87ab9d": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "4b909c27b963db975cc7d7019dd3e46eed3e7719": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "4c65675a8b6272f75d3c67c1530835af31d87a76": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "4d27d4b9a188786fc6a56745506cec2acfc51f83": [
+      "nscd/netgroupcache.c"
+    ],
+    "4dafa087ff5fe7df45bd37dc727e988da6b8c935": [
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "4e9580793f072947677320a0e8f31f923a879264": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "4e99c64c655292c62f05e7464a9449f578a81956": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "4ea972b7edd7e36610e8cde18bf7a8149d7bac4f": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-noaaaa-vc.c"
+    ],
+    "4ebd33dd77eabe8d4c45232bed4b42a31d2f9edc": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "4ed98540a7fd19f458287e783ae59c41e64df7b5": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "502861645bb1baf650d58e2ddd6b230bc26676c9": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "506ea57086bfb9ce3daff1c14246a1cb532aba0a": [
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "52413b8eddd0e14bd558a4e20a50639867972717": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "5256941bc811248670eda4636dccd0a390d34dec": [
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "5275202b4c108208b1ca6fa43e7c402c408b6010": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "52864ef4f3ab37996aa029552be62ec7705a195e": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "52f73e5c4e29b14e79167272297977f360ae1e97": [
+      "nscd/netgroupcache.c"
+    ],
+    "5307600ab985d7b12d34541f49c7b9003553d1d5": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "533e1c955c7bb9b761749751ec743b46c6bd2238": [
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "541ea5172aa658c4bd5c6c6d6fd13903c3d5bb0a": [
+      "nscd/netgroupcache.c"
+    ],
+    "544a00b2179f66a8b2d8d2659e6cc475530d693e": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "5451fa962cd0a90a0e2ec1d8910a559ace02bba0": [
+      "elf/dl-support.c"
+    ],
+    "546566003f88e70118301fe5bc4d7cef135d0145": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "5475e4147c1a0521777b0badad690bad6c2c451c": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "552849c43c8f14b35af3c0496502748b9c549a2a": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "55b2c0820d47b5983b4210f96991f87f11ebe7c5": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "562cd7badd3f9edd74b68316439f910f6f7c4c1f": [
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "5663ab0b833df187b15e7bb4b18173e22beb8bd1": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "57e5af90ff5054111e80acea50a6f96d0d0f366d": [
+      "NEWS",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "58927d6ca643e6c5b00625d7b5b323f7e14dc791": [
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "58b768addbc7a1696741157b34dd9580688c354e": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "595fe1fdc9909a1eb77cc507b0be1684855804e6": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "5968aebb86164034b8f8421b4abab2f837a5bdaf": [
+      "nscd/netgroupcache.c"
+    ],
+    "59740677565cf60a21cfc8117bbb40c4c7e8244d": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "5a12756f5c967e392d587d32ee401cbf8595fccb": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "5a508e0b508c8ad53bd0d2fb48fd71b242626341": [
+      "nscd/netgroupcache.c"
+    ],
+    "5c6fca0c62ce5bd6e68e259f138097756cbafd4d": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "5c75001a96abcd50cbdb74df24c3f013188d076e": [
+      "nscd/netgroupcache.c"
+    ],
+    "5d9b1b3a6a9e802c606a59c05247efeff0bce821": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "5dd252cf1d113644b3679f5a158e9ef20217865e": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "5e6ea909eba9456deead37456d803d30dbca48d8": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "5e854717be2353b3b5d9ab8d15683724f734a531": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "5ee59ca371b99984232d7584fe2b1a758b4421d3": [
+      "nss/Makefile",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "5eea50c4402e39588de98aa1d4469a79774703d4": [
+      "nscd/netgroupcache.c"
+    ],
+    "5f7cc102a78ec9d1a1ba678e4f2a1c4ede9721fa": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "5f9822839b9c9bd99fca11b59ee6e3f5cd517d53": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "612e5632b395f0e30d80a273fe87ef943377f12d": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "61737f43b1f0d9f64a6f16649625476b70f9f4d3": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "621c65ccf12ddd415ceeb2234423bd1acd0fabb3": [
+      "elf/dl-support.c"
+    ],
+    "622b721b2376ca512bcc4e671c26f1de9555d9a8": [
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "625054f30f0e7a961519f045f2364aa3ca6c1c6b": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "627a1d9f0386e20ffa6a44417891a584c3e9f5bb": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "629565b0c91dc326ac622b05982f21a374cd03c4": [
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "63b53df549451a5d69fcba6d7612ea99f517e8e3": [
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "63c60101ce7c5eac42be90f698ba02099b41b965": [
+      "sysdeps/powerpc/powerpc64/le/power10/strncmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp.c"
+    ],
+    "6453fad6f66a703de978e42744120166875cb59f": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "646b1179baabf7e91121eed9e6486776ee3496ca": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "649b0e4daf203a23b93fc140101280bcd1fbea59": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "6506ea0cb185ce28811b2ce895fc72215822ab91": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "6529a7466c935f36e9006b854d6f4e1d4876f942": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "6570e979ffea228a65f43ac56f01b641d138f882": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "66f0cb057c9b4fb1249a5fec6ef4a63511a37899": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "66fd860624adb49777dbb9611e0d44bc1b4783d1": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "67062eccd9a65d7fda9976a56aeaaf6c25a80214": [
+      "misc/syslog.c"
+    ],
+    "67db60ee152d221782d2ae915268871d3e06a007": [
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "682ad4c8623e611a971839990ceef00346289cc9": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "68c3b4f0616207b45d552ae9997aa9f99f20b393": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "68d94bbe50b7577d48998107d632ef3a0df050e3": [
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "68ee0f704cb81e9ad0a78c644a83e1e9cd2ee578": [
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "696be13f52bdb454bb5b901f1362dc9e7b410056": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "69c58d5ef9f584ea198bd00f7964d364d0e6b921": [
+      "nscd/netgroupcache.c"
+    ],
+    "69fda28279b497bd405fdd442a6d8e4d3d5f681b": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "6a52d5cab01ee8d3303f7c0939d6b2618c8a9606": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "6a8a47b75e56530a0e71b131799dd32d60362b4c": [
+      "NEWS",
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "6aa93817a5ed753f1cf00a082b68cab455786452": [
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "6ad255db1dad9f2761935d3125b5bc7fa0e6128f": [
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "6b48c0b29c359dfa84c09c32373a48c8f663c304": [
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "6bcd5d8e3668d52388a6e0580611749f93e6871f": [
+      "sysdeps/x86_64/memcmp.S"
+    ],
+    "6bd0e4efcc78f3c0115e5ea9739a1642807450da": [
+      "misc/Makefile",
+      "misc/syslog.c",
+      "misc/tst-syslog-long-progname.c",
+      "misc/tst-syslog-long-progname.root/postclean.req"
+    ],
+    "6d2d5e8545ddc41933cbf925d18d20d7f46d8691": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "6d4e5d14a09d9a871f1cb9686959c7ebba4c1942": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "6dcea74a40273431783f97743b037890a60b3d2b": [
+      "NEWS",
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "6e106dc214d6a033a4e945d1c6cf58061f1c5f1f": [
+      "nscd/netgroupcache.c"
+    ],
+    "6f9b2bfa500bf5d1cff5d990adfff4b71298dadd": [
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "6fa61e5997cca8c92e7ea9816341ecb63f8623e3": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "7056813153b65007064d820998cbdb036e21d700": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "713998bf001027c2507cb56f9d1c73e46a6bad0b": [
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "71523e8f7fea1dd19faf20aa76adad6e6ae18c45": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "71af8ca864345d39b746d5cee84b94b430fad5db": [
+      "nscd/netgroupcache.c"
+    ],
+    "71b8df7cd8a20211f6d4fb056ea6be77ea1bad50": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "72351055c6a1328c1ce2c06b72b8a4e3ebe0ef08": [
+      "libio/fileops.c"
+    ],
+    "72f64a83d56c1cf5108b6d991d5750e00570944b": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "73995ef8af25621d2a9e4296976b90a5c1574ef6": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "7403ede2d7752e59e0c47d5d33d73c2bf850e7be": [
+      "elf/dl-support.c"
+    ],
+    "7414631f8aec8b9cee1a8311506e1fdcd9b94c0d": [
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "744b63026a29f7eedbbc8e3a01a7f48a6eb0a085": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "7506abf7a852c0e9aa0013000bb87235fb9b3944": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "750a45a783906a19591fb8ff6b7841470f1f5701": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "753daf38bbd306f5d8d8552c29835b2e10c06725": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "759bf2d1d3d2c3826f315dd88ee4a595d2aa9d88": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "760820d0a8d3a362c2c345137a48a691599c3ee3": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "77fe280828e85ac329e5644e8546440e9c1b0453": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "78307c113135d46ad77f118354de610b516b75f2": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "7835b00dbce53c3c87bbbb1754a95fb5e58187aa": [
+      "nscd/netgroupcache.c"
+    ],
+    "7971add7ee4171fdd8dfd17e7c04c4ed77a18845": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "7a5864cac60e06000394128a5a2817b03542f5a3": [
+      "nscd/netgroupcache.c"
+    ],
+    "7a7432bf063144d8b581fb62b64bbb13daa12ddd": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "7a94382283db981f42856cf031a0e66ea66801a9": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "7a95873543ce225376faf13bb71c43dea6d24f86": [
+      "nscd/netgroupcache.c"
+    ],
+    "7abd383d439dc348419a9fd526d42ea4591e8aaf": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "7ad5f202f9aaa6114c3785cae24de2a3b5d365c4": [
+      "NEWS",
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "7b697a816d8d5be9da0630ed5c2b24e09d69ec93": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "7b913d41a07836def826f2164c52541a9835f324": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "7c3b68a4f9c40fbaade20242bf163f8a1b942aca": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "7c768c7f48ff433ab30897f8aec87d1e1b1bfa7b": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "7d4b6bcae91f29d7b4daf15bab06b66cf1d2217c": [
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "7df44db5d8c8e071b2f264ac9b7085b47ab0e402": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "7e12550b8e3a11764a4a9090ce6bd3fc23fc8a8e": [
+      "sysdeps/powerpc/powerpc64/le/power10/strcmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strcmp.c"
+    ],
+    "7e5a0c286da33159d47d0122007aac016f3e02cd": [
+      "misc/syslog.c"
+    ],
+    "7e6b0af755e6087d08d85aebe8a1574e5ba40f7c": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "7ea06e994093fa0bcca0d0ee2c1db271d8d7885d": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "7f02afe224b94b7afd45dd07395bece7b77d7d59": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "7f19ef14fbce095d4c77395e258320cad2ea2b28": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "7fa3c4bf475ef0feacf2512f49c3b4a7231ade43": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "7fb7f800e070bc4fdce99fb45f973f0c3e470227": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "8006457ab7e1cd556b919f477348a96fe88f2e49": [
+      "nss/Makefile",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "8042da2f3ff7cfb82138067d524b2cfc0511065e": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "80716187252ab0cf8139d24075e5e02303ae8298": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "808a84a8b81468b517a4d721fdc62069cb8c211f": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "809a315554ee71ed4468d11f0c4f67796280bc4f": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "809fd7179d4391debd553459e58c414ef59a32c8": [
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "80c48b60b9aa3568ef89118de84386ba75734229": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "80cc58ea2de214f85b0a1d902a3b668ad2ecb302": [
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "80e1623933558cd8f3ce055398fd627c7f598f01": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "82ef31ef72b54367ac711b8e9a500e64d8a45a7c": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "831f63b94ceb92fb14c0d1a7ddad35a0d1404c71": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "8362e8ce10b24068bacc19552c128dd10e082fd9": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "8362f838259c67d4fed489d9a4157341251d7f42": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "839898777226a3ed88c0859f25ffe712519b4ead": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "84bdbf8a6f2fdafd3661489dbb7f79835a52da82": [
+      "sysdeps/powerpc/powerpc64/le/power10/strncmp.S",
+      "sysdeps/powerpc/powerpc64/multiarch/Makefile",
+      "sysdeps/powerpc/powerpc64/multiarch/ifunc-impl-list.c",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp-power10.S",
+      "sysdeps/powerpc/powerpc64/multiarch/strncmp.c"
+    ],
+    "856bac55f98dc840e7c27cfa82262b933385de90": [
+      "nss/Makefile",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "8571ab8d42646d44da439b243e0f6875742b36b0": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "85a0a0562a51c7778918f77ae4bf82e3459eefc0": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "86f1d5f4129c373ac6fb6df5bcf38273838843cb": [
+      "nscd/netgroupcache.c"
+    ],
+    "86f5333d9002c562bfa68b5629fa6cf585bc1b4b": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "87801a8fd06db1d654eea3e4f7626ff476a9bdaa": [
+      "nscd/netgroupcache.c"
+    ],
+    "87c2795cf6a7584e351036ab43e74b03ccc54a83": [
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "8918113131ae0403606d5c2933d22dd950dd59c0": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "8941538b92a574a24e9308e164869239d2b0d845": [
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "89ce64b269a897a7780e4c73a7412016381c6ecf": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "8aef9e7a7af9565c0324b4ecb38b30dfa3782fd8": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "8b3d09dc0d350191985f9d291cc30ce96f034b49": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "8b5d4be762419c4f6176261c6fea40ac559b88dc": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "8be3551ccb4e17e93ad82152de56d2c90de21f97": [
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "8ce0d03441c00092fb8388be62a9f0138d7ec86a": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "8d7949183760170c61e55def723c1d8050187874": [
+      "nscd/netgroupcache.c"
+    ],
+    "8e863fb1c92360520704a69dc948be6bb4a17cb3": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "8ed4fc50504d7a6e043c62a9616f15cc91f625a8": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "8f25efbe9bb30580efc87d0ead9dfa91fb564a1d": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "8f7b82ca53acc6740da5fc9abca73076efdef339": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "8fe86163d6af8e5027e4d9c485822570db8fdcff": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "900af32a29f2e108ac1ee58bc0c24b0a9bab6a76": [
+      "NEWS",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "90db02ef73907d830b1d8d86d554ba35626b006f": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "920b3fbbd7773f826a198be6ca5e98d96d52481d": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "9230d6187263c5d5dab7483794ebd88acb9b9765": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "92b2bacc8a203a9189500128b0ae2ff6408c5f1f": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "92b93a3bc26c9f56e8347bc47ec047f9639fc6da": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "9318c2571576017d280a31b7b9ab576c9b696b1a": [
+      "misc/tsearch.c"
+    ],
+    "9344c796f7a4ac8f2c59de63f3e1e936b51e817d": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "93816c09e29f356e0ad2871a487f0ae8e0582445": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "93967a2a7bbdcedb73e0b246713580c7c84d001e": [
+      "sysdeps/x86_64/multiarch/memcmp-sse2.S"
+    ],
+    "939c46daad7a813014bdb2b9ca7e060a48416fe6": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "93ec466e927f839b38507a51d4ac1e9ca25cc8b9": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "95a049c9ef23f6ea3bf8404519504561146c5c89": [
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "95b329080ff208efb0d60f90df7a95c72ff70075": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "9648c57ef3476d283b495c845782fd04c8d00bff": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "965b580070b8184b0dd390800d9194291a600e67": [
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "966d6ac9e40222b84bb21674cc4f83c8d72a5a26": [
+      "nscd/netgroupcache.c"
+    ],
+    "96863dee262225cfb79f9fe45e06fd188319c7b8": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "973fe93a5675c42798b2161c6f29c01b0e243994": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "9765a538ebf8661a6e5578e01e35a3dd30db7eb4": [
+      "libio/fileops.c"
+    ],
+    "979ad67d8f7787bd5a51eb5d549d24dccda7dcd3": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "97a4292aa4a2642e251472b878d0ec4c46a0e59a": [
+      "misc/Makefile",
+      "misc/syslog.c",
+      "misc/tst-syslog-long-progname.c",
+      "misc/tst-syslog-long-progname.root/postclean.req"
+    ],
+    "97d9b69403cb49d57162a2a0565d41b89de878cd": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "99bab4aa753d28c8fa081ba67063dc9b07b54f0c": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "99fe2488cf890734b900bc825183f80e59c62fa8": [
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "9a2d68ffcdef893342e4f3da888c0d84ffae02bf": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "9c0d2a8a46e9232c4e81318a1a4d09af6733cc8e": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "9de7a7177bf1651c24cd23533d9b19fa15b9148f": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "9e2dfdbdc76198af6aeb8d50ecb264f869694181": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "9eec9c8f59d696bb3d60fb68e8b043680d339d58": [
+      "NEWS",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "9f5618167ace74d8b548f527bd399b1acd7fa695": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "9f5f18aab40ec6b61fa49a007615e6077e9a979b": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "9fa2a0e0706eee76397f7d0215ff682595acfc2e": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "9fd9cbf6cf7a3a40ea1844996e39fd4e7c692628": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "9fe8576664d43b87ca19401fb6a975e217e47623": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "9ff7ecb4cd1c12c6b8b24653ecf44841fb866be5": [
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "a1072ef6e3af79c43231e39213f707d0e32df39c": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "a19add984c222ca8da3a788990126a05e358b97f": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "a388c4002d42d83f2858897c947308df648310b1": [
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "a3aa033c88d1e5da2ef3c6e68cf28449339eba0f": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "a3d7865b098a3a67c44f7812208d9ce4718873ba": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "a44e104fe685c730ea43612fae39ba77b4d2d973": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "a518d1764e21ccfbff2bda2d55da2b4872c7fe4c": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "a5784142dc8f96c5f4b467cdc743b62c7d7d8413": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "a5df7fc4b83f2d63e2258194a22c46f9754cdb20": [
+      "NEWS",
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "a66bc3941ff298e474d5f02d0c3303401951141f": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "a6bf47887f24b2b394acb301a3189fda04bd4d4d": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "a77064893bfe8a701770e2f53a4d33805bc47a5a": [
+      "nscd/netgroupcache.c"
+    ],
+    "a77cf5e19bf7a8b3966eba81c1f0db596690c2b6": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "a7b60d23bbb56eaef59f4962e4140062e552600a": [
+      "resolv/ns_print.c"
+    ],
+    "a8070b31043c7585c36ba68a74298c4f7af075c3": [
+      "nscd/netgroupcache.c"
+    ],
+    "a8b0561db4b9847ebfbfec20075697d5492a363c": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "a8f87c2f3ebd8674876fc5a504a8cbe16429260c": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "a9728f798ec7f05454c95637ee6581afaa9b487d": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "a9a8d3eebb145779a18d90e3966009a1daa63cd8": [
+      "nscd/netgroupcache.c"
+    ],
+    "aa09be794f744746d48e780689862d443c230886": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "aa8db98a1b04fc4319dbad5a5f06ac8825d51ed0": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "ab325a5c7e76033d6da81df88c844c8c852197d0": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "ab85ede1c7f69d2ea94547a315a0ebbfc04b2073": [
+      "NEWS",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "acf870165a07fb229e10e53b1fd53520e8c0cf9d": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "aee7094c884670a3a7a2ec35b96db22127e281b9": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "afc75ec81de7011293752745789059ace1723569": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "b027d5b145f1b2908f370bdb96dfe40180d0fcb6": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "b048a482f088e53144d26a61c390bed0210f49f2": [
+      "nscd/netgroupcache.c"
+    ],
+    "b077e9164e1c335dde7383c55f1827305d11b785": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-iconv-ibm1390.c"
+    ],
+    "b090cf226ff65b913e41536f1f573f500855615c": [
+      "stdlib/Makefile",
+      "stdlib/strfmon_l.c",
+      "stdlib/tst-strfmon-bug34510.c"
+    ],
+    "b0ec8fb689df862171f0f78994a3bdeb51313545": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "b1f4d92d6842277aac505d9e0555da85a08b5ee0": [
+      "NEWS",
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "b21dfcc4121b9a1b46e6f3cdafa6994824ed6fb0": [
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "b25508dd774b617f99419bdc3cf2ace4560cd2d6": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-noaaaa-vc.c"
+    ],
+    "b4bca35ab9e76890504c4dbdd5eaf15a93514580": [
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "b4e23c75aea756b4bddc4abcf27a1c6dca8b6bd3": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "b4e7176bd0e1a833dde7a8a861be2b73ceae3d37": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "b6742463694b1dfdd5120b91ee21cf05d15ec2e2": [
+      "nscd/netgroupcache.c"
+    ],
+    "b69ef93f992e131242f71126a89a54af8cf1055a": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "b712be52645282c706a5faa038242504feb06db5": [
+      "sysdeps/x86_64/multiarch/memcmp-sse2.S"
+    ],
+    "b7529346025a130fee483d42178b5c118da971bb": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-noaaaa-vc.c"
+    ],
+    "b79b2b10f115556533021a9aa31e8bf9752e0d30": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "b8a1c7f44cb1a5184bb28526fac0b13718a0c577": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "b977d4ee716e4ea39f19929a6aa4be6798c0e7af": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "b989519fe1683c204ac24ec92830e3fe3bfaccad": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "b9b7d6a27aa0632f334352fa400771115b3c69b7": [
+      "misc/syslog.c"
+    ],
+    "ba37b7465239b5496b013dd5279b495a4a0f4eb5": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "bafadc589fbe21ae330e8c2af74db9da44a17660": [
+      "nscd/netgroupcache.c"
+    ],
+    "bb59339d02faebac534a87eea50c83c948f35b77": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "bbdd55995f66a155ac043a49a8084e2414f96cde": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "bbf5a58ccb55679217f94de706164d15372fbbc0": [
+      "nscd/netgroupcache.c"
+    ],
+    "bd77dd7e73e3530203be1c52c8a29d08270cb25d": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-noaaaa-vc.c"
+    ],
+    "be465ea217ccc7443a3abfc2bbec009f09327308": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "be602180146de37582a3da3a0caa4b719645de9c": [
+      "nscd/netgroupcache.c"
+    ],
+    "be95f7699dce0ad9516d9cabaeee4b68d4e49607": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "bedd7cc909a3e22207b22542cb17d892ca0dce58": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "bf9ae410e7f87518474d69c7d4a289767c951ecf": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "bfc4dd9e526eacf3017dd8864ba0848e9d045dd4": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "c04a21e050d64a1193a6daab872bca2528bda44b": [
+      "nscd/netgroupcache.c"
+    ],
+    "c0c8a45dee30c8089822d859575a3ad4324b15ff": [
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "c0ebe959a30ee2832caaad6507c38594734fe77c": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "c136e91d8a15e7ac8e3784fc06414c5e0431441c": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "c1d82fe3beca4efb954ff2db82b1a486e4dbf9d1": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "c2b1651cab83e16189c7ebbf8a0496432c0c11d5": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "c32fd59314c343db88c3ea4a203870481d33c3d2": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "c34f470a615b136170abd16142da5dd0c024f7d1": [
+      "nscd/netgroupcache.c"
+    ],
+    "c35a0335cad5f6d0a48f38b59c08610e2e166711": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "c580e6466d6da8262820cdbad19f32c5546226cf": [
+      "iconvdata/Makefile",
+      "iconvdata/big5hkscs.c",
+      "iconvdata/tst-iconv-big5-hkscs-to-2ucs4.c"
+    ],
+    "c7f5a67c805a58c6ddfa052093bdeced59f6aeda": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "c84018a05aec80f5ee6f682db0da1130b0196aef": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "c8b82ee213864cde592d33aee27f12b6eaec9d00": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "c90398e00571476711792baacb6d92bd2a7b6891": [
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "c9188d333717d3ceb7e3020011651f424f749f93": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "c975328e4fcc7f9ee2d592b36fdc37eeeabb0ce7": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "c97fdd483232a831829aaff458a212307f1bf4bc": [
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "c980549cc6a1c03c23cc2fe3e7b0fe626a0364b0": [
+      "stdio-common/Makefile",
+      "stdio-common/tst-grouping3.c",
+      "stdio-common/vfprintf-process-arg.c"
+    ],
+    "c99f886de54446cd4447db6b44be93dabbdc2f8b": [
+      "nscd/netgroupcache.c"
+    ],
+    "ca3f55d6cfa4df647e440eeee61381aa05fd2ac6": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "ca44a6609c29a683b03575fa035c6d17aa591e72": [
+      "resolv/ns_print.c"
+    ],
+    "ca6c81125a985a1685a6ecc346cff3a98e549ecf": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "caa3151ca460bdd9330adeedd68c3112d97bffe4": [
+      "nscd/netgroupcache.c"
+    ],
+    "cb4c62448047c043981deea84e5e01eccf8b36d4": [
+      "resolv/ns_print.c"
+    ],
+    "cb61572ea3f773e1e1978f6c412cc36a30acdb0c": [
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "cb6b44eac82762da6b244657a1b0f59af5b8e282": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "cbf39c26b25801e9bc88499b4fd361ac172d4125": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "cbf59b836645b6ac69ad8c47a560598bc4942ecc": [
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "cc68b2840b1db99ea520f8a59232d854eb4ba28e": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "cca93e5d88d3d4ed073c03100467696f652269e7": [
+      "libio/Makefile",
+      "libio/tst-fopen-ccs-empty.c"
+    ],
+    "ccbfb4956694d4d84799f54a98fa2a1f3ad73ca8": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "cceaaef2a2d0ddb24fae455e8e2217fd849b18b2": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "cdb9ba84191ce72e86346fb8b1d906e7cd930ea2": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "ce65d944e38a20cb70af2a48a4b8aa5d8fabe1cc": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "ceaaea8ac1c18c829db40be6cee4895d03d905b3": [
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "cf16a6933ca5cb55928fe39cd3d50530a7a7237f": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/glob.c",
+      "posix/tst-glob-nospace.c"
+    ],
+    "cf6d8bbdec987777618861f4acdbdbd5aff640e4": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "d0338312aace5bbfef85e03055e1212dd0e49578": [
+      "misc/syslog.c"
+    ],
+    "d1a83b6767f68b3cb5b4b4ea2617254acd040c82": [
+      "misc/Makefile",
+      "misc/syslog.c",
+      "misc/tst-syslog-long-progname.c",
+      "misc/tst-syslog-long-progname.root/postclean.req"
+    ],
+    "d1b721736c3ed68f27e9a3452b13853cbeb21910": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "d1c3b9aa523c4106d63f3fd9d4a5af93fe294f31": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "d1c53ae1890645db0cb4b25af0d0fd1e312d6b82": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "d210011f1536c8322157cbb4fe4229b35c834c08": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "d37c2b20a4787463d192b32041c3406c2bd91de0": [
+      "misc/syslog.c"
+    ],
+    "d5409a1be010699794264162c551ba60f05ee6c3": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "d542541863123191cdf6335b171b024a969d8b49": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "d549918c84928e2fb18a756d2c0e40da097da3fe": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "d5cb07fe1911133e0708dced0ffb23c6295136ad": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "d62fa7162f7f583620092c951eee08310dbc0e79": [
+      "NEWS",
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "d6c156c326999f144cb5b73d29982108d549ad8a": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "d6c6dd71c63411229e3a39cb4946546acd22a668": [
+      "resolv/resolv_conf.c",
+      "resolv/tst-resolv-res_init-skeleton.c"
+    ],
+    "d6f08d1cf027f4eb2ba289a6cc66853722d4badc": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "d6ff274313d79feb864cc10eb775b91c817a67e9": [
+      "misc/tsearch.c"
+    ],
+    "d7d9cd623e152d804897281e5e6a15e65e66826f": [
+      "NEWS",
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "d7ff6ae865632016bda5b294721a034dd3953f70": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "d862cfd894ce1e1ec3d0bf46f5dbd4179c81cc48": [
+      "NEWS",
+      "libio/fileops.c"
+    ],
+    "d8a7579f2182bd08a57ab15f13e959a01ffd7193": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "d8d7197c4175d997ce3c65e0f8f925dcfb8deb71": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "d9087f90b8422f76ce07aec025668fb15b3e519b": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "dae425b554207f7c4599c7fac707ad4c08545674": [
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "dbd8335c8ce8af11226ee1514d7a020b15c63345": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "dbfe61f146a2360cae7c1a02f1b2df7cdb053269": [
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "dcc367f148bc92e7f3778a125f7a416b093964d9": [
+      "NEWS",
+      "elf/dl-tunables.c",
+      "elf/tst-env-setuid-tunables.c"
+    ],
+    "dd9945c0ba40d2dbc9eb7c99291ba6b69bd66718": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "ddcaed5dfb05b2c1a6ea842fd6b643501365450a": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "ddf542da94caf97ff43cc2875c88749880b7259b": [
+      "misc/syslog.c"
+    ],
+    "de0cf6fb37050320f96bec0fedaf84ecdd34998c": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "df2bb178a5a6119bcf9775d8c16961bfc5042dc1": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "df4e1f4a5096b385c9bcc94424cf2eaa227b3761": [
+      "NEWS",
+      "assert/assert.c",
+      "sysdeps/posix/libc_fatal.c"
+    ],
+    "dfc8ef388ef7856f318ade7dec501f92ce54f9e3": [
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "dfdb4ab05a0df20f596cc1b7579980c570673e6c": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "e0255667219930c97d74f497449d8bd50de27968": [
+      "NEWS",
+      "iconvdata/Makefile",
+      "iconvdata/tst-bug35016.c",
+      "iconvdata/uhc.c"
+    ],
+    "e09ee267c03e3150c2c9ba28625ab130705a485e": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "e0e79165ce0b40b65ee414f90f7f828518f087db": [
+      "NEWS",
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "e10977481f4db4b2a3ce34fa4c3a1e26651ae312": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "e1135387deded5d73924f6ca20c72a35dc8e1bda": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "e1a3937a9e5f8803581ae957a781492b4d6ec851": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-vfscanf-bz34008.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "e1eca19380cd86025f30938b199366ccab951c26": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "e2789c46e3bfdcd67a82bea9946b315c179e83d3": [
+      "misc/tsearch.c"
+    ],
+    "e2cefe16c37a617df9f11407cb00a272a6098823": [
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "e39d4ded3f28903fd2a504da8dfd136bcd285477": [
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "e3ccb230a961b4797510e6a1f5f21fd9021853e7": [
+      "nss/Makefile",
+      "nss/nss_test_gai_hv2_canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.c",
+      "nss/tst-nss-gai-hv2-canonname.h",
+      "nss/tst-nss-gai-hv2-canonname.root/postclean.req",
+      "nss/tst-nss-gai-hv2-canonname.root/tst-nss-gai-hv2-canonname.script",
+      "sysdeps/posix/getaddrinfo.c"
+    ],
+    "e3eef1b8fbdd3a7917af466ca9c4b7477251ca79": [
+      "nscd/netgroupcache.c"
+    ],
+    "e43e46f94398b3de446fec11da1e7633ea5202ec": [
+      "iconvdata/shift_jisx0213.c"
+    ],
+    "e51386549a74db9727b22a96e2f0fc5d1377437b": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "e51efbc44f228425a405b805637d80ef81dc2345": [
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "e54d25883d80ecd66515fbbaeb6d64cf215d08eb": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "e56ff82d5034ec66c6a78f517af6faa427f65b0b": [
+      "resolv/nss_dns/dns-network.c",
+      "resolv/tst-resolv-network.c"
+    ],
+    "e622f82ea8797704ac8f761f88ed3e429e97fedd": [
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "e64ae5a591f0604b7504df4df631857bb11cc78b": [
+      "resolv/ns_print.c"
+    ],
+    "e6ae66ce3e8dc6dae0877c4147ead3f4dfbadae4": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "e97cfe2293ed097eb3d0b4c18274d22855e65130": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "e9a244233876ecaa18f6f7a63400965cad1123e8": [
+      "NEWS",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "e9cd298e780c2e99647ee46baa046bb00b2bdfae": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "ec116a0fbedcc860631e525e70b409cf295f27da": [
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "ec67d1012d1cb1d85d69a712286b0667dde9003d": [
+      "NEWS",
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/tst-dl-path-normalize.c"
+    ],
+    "ed0c137b97eb940b4b64981e84ed806d3276edd9": [
+      "elf/Makefile",
+      "elf/dl-load.c",
+      "elf/dl-path-normalize.h",
+      "elf/libtst-origin-secure-mod.c",
+      "elf/tst-dl-path-normalize.c",
+      "elf/tst-origin-secure-evilmod.c",
+      "elf/tst-origin-secure-victim.c",
+      "elf/tst-origin-secure.c",
+      "elf/tst-origin-secure.h",
+      "elf/tst-origin-secure.root/postclean.req"
+    ],
+    "ed4f16ff6bed3037266f1fa682ebd32a18fce29c": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "edcc8ffa792799b91e2e8058057a8f56432f3f94": [
+      "NEWS",
+      "iconvdata/euc-jisx0213.c"
+    ],
+    "ef3bfb5f910011f3780cb06aa47e730035f53285": [
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "ef8b716316bdd056c62111cc8d3e06f502d42968": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "f07476e2fa562672d9643ad82b1fca5dad4ae567": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-append.c",
+      "posix/wordexp.c"
+    ],
+    "f0ddb83cdb936daca0c14dc588150944390d767f": [
+      "NEWS",
+      "resolv/ns_print.c"
+    ],
+    "f13c1bb0f97fbc12a6ba1ab5669ce561ea32b80a": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "f18446d7b4a423090ee5e328c36b3c2a0f26041c": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "f205b3af56740e3b014915b1bd3b162afe3407ef": [
+      "nscd/netgroupcache.c"
+    ],
+    "f20a8d696b13c6261b52a6434899121f8b19d5a7": [
+      "nscd/netgroupcache.c"
+    ],
+    "f247c0a2fb5b3e48a771d2d23efc9a45c64e957d": [
+      "string/Makefile",
+      "string/test-strncasecmp-nonarray.c",
+      "sysdeps/powerpc/powerpc64/power8/strcasecmp.S"
+    ],
+    "f30ac9a9b85be387052f2eb3899fcda52f9f77a1": [
+      "NEWS",
+      "stdio-common/Makefile",
+      "stdio-common/tst-wscanf-nul.c",
+      "stdio-common/vfscanf-internal.c"
+    ],
+    "f32df842ab1c33c6b5a790396d161da871f97581": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-invalid-ptr.c"
+    ],
+    "f430c8f78ffafef57279b8f846d30499c3ffdbf7": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "f4fa8bf4cd845d837a44e11cbc1f301b3c390735": [
+      "NEWS",
+      "intl/Makefile",
+      "intl/dcigettext.c",
+      "intl/tst-gettext-path-traversal.c"
+    ],
+    "f4fd9ae87afb6ceecfb8b838687b599f7d630d92": [
+      "NEWS",
+      "intl/dcigettext.c",
+      "sysdeps/generic/unsecvars.h"
+    ],
+    "f6d48470aef9264d2d56f4c4533eb76db7f9c2e4": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "f75c298e747b2b8b41b1c2f551c011a52c41bfd1": [
+      "nscd/netgroupcache.c"
+    ],
+    "f781eca2a374d3759320e0dea8595b549eb8d823": [
+      "NEWS",
+      "libio/Makefile",
+      "libio/bug-wgenops-bz33998.c",
+      "libio/wgenops.c"
+    ],
+    "f806c45178dbca3be08a25cc5dd6d5542ce84a59": [
+      "libio/fileops.c"
+    ],
+    "f82c16babf26c9d4c46399111ed8383d84c93d67": [
+      "iconvdata/Makefile",
+      "iconvdata/ibm1364.c",
+      "iconvdata/tst-bug33980.c"
+    ],
+    "f877956672b3107991019f2d3390d32c41ae0964": [
+      "NEWS",
+      "localedata/charmaps/CP1255",
+      "localedata/charmaps/CP1258"
+    ],
+    "f972f705f27ec11547f163cdd6e10b5074cc463d": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/regexec.c",
+      "posix/tst-regexec-regs-free.c"
+    ],
+    "f984e2d7e8299726891a1a497a3c36cd5542a0bf": [
+      "assert/Makefile",
+      "assert/tst-assert-sa-2025-0001.c"
+    ],
+    "f9dc609e06b1136bb0408be9605ce7973a767ada": [
+      "iconvdata/Makefile",
+      "iconvdata/iso-2022-cn-ext.c",
+      "iconvdata/tst-iconv-iso-2022-cn-ext.c"
+    ],
+    "fa3ea0362354af7370abb5fe8c6f31a32a73af8e": [
+      "nscd/aicache.c",
+      "nscd/hstcache.c"
+    ],
+    "fb22fd3f5b415dd4cd6f7b5741c2f0412374e242": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "fb4db64a04ad6c96cd1fbb7e02eb59323b1f2ac2": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ],
+    "fb6b8822175769b5794fb6ea04f2895483a29b61": [
+      "malloc/malloc.c",
+      "malloc/tst-malloc-too-large.c"
+    ],
+    "fcac458c66a9323e3973c39436b15899cb7dee4b": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-tilde.c",
+      "posix/tst-wordexp-tilde.root/etc/group",
+      "posix/tst-wordexp-tilde.root/etc/nsswitch.conf",
+      "posix/tst-wordexp-tilde.root/etc/passwd",
+      "posix/wordexp.c"
+    ],
+    "fcfb867c58ab5dc402a072fe23534fa3b8ff2616": [
+      "posix/Makefile",
+      "posix/regcomp.c",
+      "posix/regex_internal.c",
+      "posix/regexec.c",
+      "posix/tst-regcomp-bracket-free.c"
+    ],
+    "fd8a0c885e4092d6561a3bbfd4a28022d101d857": [
+      "NEWS",
+      "resolv/Makefile",
+      "resolv/res-noaaaa.c",
+      "resolv/tst-resolv-noaaaa-truncated.c"
+    ],
+    "fe0d0f156522f4812f9993419c34249933b17379": [
+      "NEWS",
+      "misc/tsearch.c"
+    ],
+    "fe7ce8f57442cbe647f3af1b3e35343e2ef437b3": [
+      "resolv/Makefile",
+      "resolv/nss_dns/dns-host.c",
+      "resolv/tst-resolv-dns-section.c"
+    ],
+    "ff2b172803f6bbd897755d2ce83ec4323a1a15b3": [
+      "NEWS",
+      "posix/Makefile",
+      "posix/tst-wordexp-reuse.c",
+      "posix/wordexp.c"
+    ]
+  }
+}

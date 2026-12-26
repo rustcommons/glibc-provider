@@ -1,0 +1,5 @@
+Malformed advisory fixture
+
+CVE-Id: not-a-cve
+Public-Date: 2099-01-01
+Fix-Commit: missing-hash-and-version

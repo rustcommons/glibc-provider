@@ -124,6 +124,11 @@ user's go-ahead.
   Add a target when adding a parser. A fuzz crash is a bug: fix it with a
   regression test, or report it if the fix needs a decision.
 - Scorecard publishes results on main and weekly.
+- The weekly glibc advisory check matches official fix paths against recorded
+  embedded-object inputs ([MAINTAINING](docs/MAINTAINING.md#glibc-security-advisories)).
+  Review baseline changes in `qualification/glibc-advisories.json` through PRs.
+  Embedded matches require impact review; unresolved fixes are not runtime-only
+  passes. Runtime glibc CVEs remain the target distribution's responsibility.
 - Releases publish only through
   [trusted-publishing.yml](.github/workflows/trusted-publishing.yml), the Rust
   Commons [standard release pipeline](https://github.com/rustcommons/.github/blob/main/docs/TRUSTED-PUBLISHING.md):
