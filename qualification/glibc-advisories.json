@@ -39,7 +39,7 @@
       "advisory_blob": "1b992ee168478e71a4c0d24e633b5d123b35a1df",
       "verdict": "runtime-only",
       "reviewed_on": "2026-12-26",
-      "reason": "Owner/coordinator scope review (2026-12-26): catopen/CVE-2026-146837 concerns target-runtime message catalog loading, not startup objects or nonshared archives. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
+      "reason": "Coordinator scope review (2026-12-26): catopen (catgets/) is implemented in libc.so and is not among this repository's startup or nonshared inputs. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
     }
   },
   "advisories": [
@@ -3931,7 +3931,7 @@
       "checked_on": "2026-12-26",
       "verdict": "runtime-only",
       "matches": [],
-      "manual_review": "Owner/coordinator scope review (2026-12-26): catopen/CVE-2026-146837 concerns target-runtime message catalog loading, not startup objects or nonshared archives. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
+      "manual_review": "Coordinator scope review (2026-12-26): catopen (catgets/) is implemented in libc.so and is not among this repository's startup or nonshared inputs. Upstream has no Fix-Commit tags at this snapshot; this is a manual scope classification, not a fix-file comparison. Reassess when advisory contents change."
     },
     {
       "id": "GLIBC-SA-2026-0036",

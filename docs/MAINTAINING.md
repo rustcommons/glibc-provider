@@ -207,7 +207,7 @@ objects/releases and check dates. Version labels are upstream commit annotations
 not invented affected-version intervals: e.g. `2.44-102` means a branch fix **not
 in the 2.44 tarball**. Changed advisories or input tables trigger reassessment.
 A missing fix is unresolved and alerts for manual review; it never silently
-becomes runtime-only. The seed explicitly records the owner's runtime scope
+becomes runtime-only. The seed explicitly records the coordinator's runtime scope
 review for catopen (no upstream fix tags yet), and identifies upstream's rejected
 advisory separately. Manual reviews are bound to exact advisory blob identities.
 

@@ -14,7 +14,9 @@ case record for this read-only evaluation, not a claim of runtime qualification.
 - Result: 0 `embedded`, 55 `runtime-only`. Of these, 53 have a fix-file comparison;
   GLIBC-SA-2026-0008 (CVE-2026-5358) is explicitly rejected upstream, with no fixes;
   GLIBC-SA-2026-0035 (CVE-2026-146837, catopen) has no fix tags and is explicitly
-  recorded using the owner's 2026-12-26 runtime-scope review, bound to that blob.
+  recorded as **Coordinator scope review (2026-12-26)**, bound to that blob:
+  catopen is implemented in `libc.so` (`catgets/`) and is not among the startup
+  or nonshared inputs.
   Neither no-fix record is presented as an automated fix-file comparison.
 - Sourceware rate limiting was encountered during the initial sweep; bounded
   retry/backoff and sequential reads completed the fetch. The scanner retains
