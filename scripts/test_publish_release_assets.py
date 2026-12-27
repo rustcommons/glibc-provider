@@ -1,6 +1,7 @@
 """Release writes are modeled locally; mismatches must never replace assets."""
 
 import json
+import subprocess
 from pathlib import Path
 import tempfile
 import unittest
@@ -27,6 +28,7 @@ class ReleaseTests(unittest.TestCase):
         self.downloads = {}
         self.writes = []
         self.exists = True
+        self.lag = 0
 
     def add_asset(self, name):
         asset_id = len(self.release['assets']) + 100
@@ -36,6 +38,9 @@ class ReleaseTests(unittest.TestCase):
 
     def gh(self, *args):
         if args[:3] == ('api', '--paginate', '--slurp'):
+            if self.exists and self.lag:
+                self.lag -= 1
+                return b'[[]]'
             return json.dumps([[self.release] if self.exists else []]).encode()
         if args == ('api', 'repos/example/repo/releases/42'):
             return json.dumps(self.release).encode()
@@ -74,6 +79,15 @@ class ReleaseTests(unittest.TestCase):
         self.publish()
         self.assertEqual(self.writes[0][:2], ('release', 'create'))
         self.assertFalse(self.release['draft'])
+
+    def test_create_draft_tolerates_mocked_list_lag(self):
+        self.exists = False
+        self.lag = 2
+        with patch('time.sleep') as sleep:
+            self.publish()
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [1, 2])
+        self.assertFalse(self.release['draft'])
+        self.assertEqual(sum(args[:2] == ('release', 'create') for args in self.writes), 1)
 
     def test_resume_draft_and_publish_signature(self):
         self.add_asset('SHA256SUMS')
@@ -133,6 +147,27 @@ class ReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'metadata'):
             self.publish()
         self.assertEqual(self.writes, [])
+
+
+class DraftVisibilityTests(unittest.TestCase):
+    def test_timeout_has_distinct_error_and_exact_backoff(self):
+        with patch.object(release, 'gh', return_value=b'[[]]') as api, patch.object(release.time, 'sleep') as sleep:
+            with self.assertRaisesRegex(ValueError, 'release not found after create'):
+                release.created_draft('example/repo', 'v9.9.9')
+        self.assertEqual(api.call_count, 7)
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [1, 2, 4, 8, 15, 30])
+
+    def test_api_error_multiple_matches_and_non_draft_fail_immediately(self):
+        for response in (subprocess.CalledProcessError(1, ['gh']),
+                         b'[[{"tag_name":"v9.9.9","draft":true},{"tag_name":"v9.9.9","draft":true}]]',
+                         b'[[{"tag_name":"v9.9.9","draft":false}]]', b'invalid json'):
+            with self.subTest(response=response):
+                effect = response if isinstance(response, Exception) else None
+                with patch.object(release, 'gh', side_effect=effect, return_value=response) as api, patch.object(release.time, 'sleep') as sleep:
+                    with self.assertRaises((ValueError, subprocess.CalledProcessError)):
+                        release.created_draft('example/repo', 'v9.9.9')
+                self.assertEqual(api.call_count, 1)
+                sleep.assert_not_called()
 
 
 if __name__ == '__main__':

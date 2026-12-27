@@ -14,6 +14,10 @@ See the [versioned notes](https://github.com/rustcommons/glibc-provider/tree/mai
 
 ### Repository
 
+- Retry a newly created draft release's visibility for up to 60 seconds before
+  reporting it missing. API errors, ambiguous tags and non-draft results still
+  fail immediately; metadata, asset and published-release checks remain required.
+
 - Added a weekly check of official glibc advisories against the recorded startup
   and nonshared object source/header inputs. New or changed advisories are
   reported in one review issue; embedded-input matches require provider review,
