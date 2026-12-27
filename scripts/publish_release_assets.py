@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 
 from release_signing import verify
 
@@ -36,6 +37,23 @@ def check_asset(asset, file, repo):
         raise ValueError(f"Release asset digest mismatch: {file.name}")
 
 
+def created_draft(repo, tag):
+    # Retry only absence after successful create; errors and unsafe states
+    # propagate immediately. Never retry the create operation itself.
+    for delay in (0, 1, 2, 4, 8, 15, 30):
+        if delay:
+            time.sleep(delay)
+        releases = json.loads(gh("api", "--paginate", "--slurp", f"repos/{repo}/releases"))
+        matches = [r for page in releases for r in page if r["tag_name"] == tag]
+        if len(matches) > 1:
+            raise ValueError("Multiple releases for tag")
+        if matches:
+            if not matches[0]["draft"]:
+                raise ValueError("New release is not a draft")
+            return matches
+    raise ValueError("release not found after create (60-second visibility window)")
+
+
 def publish(repo, version, dist):
     tag = "v" + version
     notes = Path(f"docs/releases/{tag}.md").read_text()
@@ -58,8 +76,7 @@ def publish(repo, version, dist):
             body.write_text(notes)
             gh("release", "create", tag, "--repo", repo, "--verify-tag", "--draft",
                "--title", title, "--notes-file", str(body))
-        releases = json.loads(gh("api", "--paginate", "--slurp", f"repos/{repo}/releases"))
-        matches = [r for page in releases for r in page if r["tag_name"] == tag]
+        matches = created_draft(repo, tag)
     if len(matches) != 1:
         raise ValueError("Expected one release")
     release_id = matches[0]["id"]
